@@ -1,0 +1,1498 @@
+nerc_region,outage_cause,demand_loss_mw,customers_affected,month,hour,is_weekend,recovery_hours
+RFC,"severe weather, thunderstorm",215.0,420000.0,6,20,0,46.5
+RFC,"severe weather, thunderstorm",215.0,127000.0,6,23,0,17.666666666666668
+MRO,"severe weather, thunderstorm",424.0,120000.0,6,17,0,8.966666666666667
+SERC,"vandalism, physical",215.0,85000.0,6,14,0,0.016666666666666666
+SERC,"vandalism, physical",215.0,85000.0,6,8,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,6,9,0,9.133333333333333
+RFC,"severe weather, thunderstorm",215.0,138802.0,6,17,0,46.0
+MRO,"severe weather, thunderstorm",215.0,55951.0,6,0,1,1.0
+ERCOT,"vandalism, physical",215.0,85000.0,6,9,0,0.016666666666666666
+SERC,"vandalism, physical",215.0,85000.0,6,16,0,0.5
+WECC,"vandalism, physical",215.0,85000.0,6,9,0,0.016666666666666666
+RFC,"severe weather, thunderstorm",215.0,66383.0,6,21,0,16.666666666666668
+WECC,islanding,215.0,85000.0,6,11,0,0.38333333333333336
+SERC,"severe weather, thunderstorm",217.0,65000.0,6,23,1,6.5
+SERC,"severe weather, thunderstorm",494.0,38500.0,6,3,0,68.75
+SERC,"severe weather, thunderstorm",215.0,56475.0,6,13,0,0.016666666666666666
+WECC,islanding,338.0,85000.0,6,15,0,0.45
+ERCOT,"vandalism, physical",215.0,85000.0,6,1,0,0.08333333333333333
+WECC,"vandalism, physical",215.0,85000.0,5,11,0,5.883333333333334
+WECC,islanding,215.0,85000.0,5,12,0,0.7833333333333333
+SERC,"vandalism, physical",215.0,85000.0,5,15,0,52.0
+WECC,"vandalism, physical",215.0,85000.0,5,7,0,0.016666666666666666
+WECC,"wild fire, public appeal",3900.0,1400000.0,5,10,0,10.283333333333333
+RFC,"vandalism, physical",215.0,85000.0,5,12,0,0.05
+WECC,"vandalism, physical",215.0,85000.0,5,13,0,0.016666666666666666
+MRO,"vandalism, physical",215.0,85000.0,5,18,1,0.016666666666666666
+RFC,"severe weather, wind",215.0,56000.0,5,18,0,43.0
+WECC,"vandalism, physical",215.0,85000.0,5,8,0,0.016666666666666666
+SERC,"vandalism, physical",215.0,85000.0,5,1,0,0.016666666666666666
+SERC,"severe weather, thunderstorm",296.0,89000.0,4,3,0,10.166666666666666
+SERC,"severe weather, thunderstorm",215.0,57000.0,4,9,0,47.38333333333333
+WECC,"vandalism, physical",215.0,85000.0,4,12,1,0.03333333333333333
+RFC,"vandalism, physical",215.0,85000.0,4,7,0,0.5
+WECC,islanding,215.0,85000.0,4,15,0,2.183333333333333
+SERC,load shedding,163.0,28000.0,4,19,0,0.8666666666666667
+RFC,severe weather,215.0,164000.0,4,20,1,71.5
+RFC,"severe weather, thunderstorm",215.0,50000.0,4,18,1,38.75
+WECC,"vandalism, physical",215.0,85000.0,4,13,0,0.016666666666666666
+PR,voltage reduction,215.0,85000.0,4,11,0,0.18333333333333332
+SERC,"severe weather, wind",215.0,57200.0,4,3,0,4.75
+MRO,"fuel supply emergency, coal",215.0,85000.0,4,14,0,141.13333333333333
+PR,voltage reduction,215.0,85000.0,3,15,0,4.45
+WECC,islanding,215.0,85000.0,3,13,0,0.9333333333333333
+MRO,"vandalism, physical",215.0,85000.0,3,16,0,356.0
+WECC,"vandalism, physical",215.0,85000.0,3,11,0,0.016666666666666666
+NPCC,"vandalism, cyber",215.0,85000.0,3,0,0,0.016666666666666666
+WECC,vandalism,215.0,85000.0,3,17,0,7.516666666666667
+MRO,"vandalism, physical",215.0,85000.0,3,12,0,4.183333333333334
+SERC,"severe weather, wind",250.0,61377.0,3,19,0,16.416666666666668
+MRO,"vandalism, physical",215.0,85000.0,3,0,0,48.0
+SERC,"severe weather, winter storm",1500.0,370900.0,3,3,0,17.5
+WECC,"vandalism, physical",215.0,85000.0,3,17,0,0.016666666666666666
+MRO,"fuel supply emergency, coal",215.0,85000.0,3,9,0,312.0
+SERC,"severe weather, winter storm",215.0,65904.0,3,6,0,8.8
+WECC,"fuel supply emergency, hydro",630.0,85000.0,3,1,0,0.016666666666666666
+TRE,"severe weather, cold",215.0,85000.0,3,19,1,38.0
+SERC,"severe weather, thunderstorm, wind",221.0,66445.0,2,2,0,18.116666666666667
+SERC,"severe weather, winter storm",215.0,66000.0,2,16,0,31.316666666666666
+WECC,"vandalism, physical",215.0,85000.0,2,18,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,2,13,0,2.0
+SERC,"severe weather, winter storm",215.0,200000.0,2,12,0,75.16666666666667
+NPCC,"vandalism, physical",215.0,85000.0,2,14,0,0.016666666666666666
+SERC,"severe weather, winter storm",700.0,120124.0,2,11,0,69.61666666666666
+SERC,"severe weather, winter storm",1246.0,373835.0,2,7,0,68.7
+TRE,public appeal,215.0,85000.0,2,16,0,3.6666666666666665
+TRE,public appeal,215.0,85000.0,2,16,0,16.5
+WECC,"fuel supply emergency, natural gas",4000.0,85000.0,2,13,0,9.0
+TRE,public appeal,215.0,85000.0,2,13,0,6.7
+WECC,"fuel supply emergency, natural gas",611.0,85000.0,2,14,0,5.4
+WECC,"fuel supply emergency, natural gas",160.0,85000.0,2,13,0,6.166666666666667
+TRE,public appeal,215.0,85000.0,2,15,0,19.916666666666668
+RFC,"severe weather, winter storm",215.0,144000.0,2,1,0,115.66666666666667
+RFC,"severe weather, winter storm",215.0,101580.0,2,0,0,114.0
+RFC,"severe weather, winter storm",800.0,181000.0,2,8,0,0.016666666666666666
+NPCC,"fuel supply emergency, coal",300.0,85000.0,2,7,0,432.0
+RFC,"severe weather, winter storm",215.0,715000.0,2,5,0,0.016666666666666666
+RFC,"severe weather, winter storm",215.0,62159.0,2,7,0,44.46666666666667
+MRO,"vandalism, physical",215.0,85000.0,1,16,0,0.7333333333333333
+RFC,"severe weather, cold",215.0,85000.0,1,14,0,30.666666666666668
+WECC,"vandalism, physical",215.0,85000.0,1,21,1,14.0
+MRO,"vandalism, physical",215.0,85000.0,1,10,1,1.0
+MRO,"vandalism, physical",215.0,85000.0,1,15,0,1.5
+WECC,"vandalism, physical",215.0,85000.0,1,21,0,19.716666666666665
+SERC,"severe weather, cold",215.0,85000.0,1,16,0,20.0
+SERC,"severe weather, cold",215.0,85000.0,1,4,0,32.0
+RFC,"severe weather, cold",215.0,85000.0,1,13,0,19.933333333333334
+RFC,"vandalism, physical",215.0,85000.0,1,9,0,10.566666666666666
+MRO,"vandalism, physical",215.0,85000.0,1,13,0,1.0
+RFC,"vandalism, physical",215.0,85000.0,1,21,0,5.883333333333334
+MRO,"vandalism, physical",215.0,85000.0,1,0,0,2.25
+SERC,"vandalism, physical",10.0,85000.0,1,12,0,0.4166666666666667
+TRE,public appeal,215.0,85000.0,1,9,1,0.75
+WECC,"vandalism, physical",215.0,85000.0,1,12,0,1.45
+WECC,"vandalism, physical",215.0,85000.0,1,14,0,0.21666666666666667
+WECC,"vandalism, physical",215.0,85000.0,1,16,0,0.016666666666666666
+SERC,"severe weather, cold",4545.0,677858.0,1,6,0,3.0
+RFC,"severe weather, cold",576.0,85000.0,1,5,0,1.5
+SERC,"severe weather, cold",4853.0,677858.0,1,18,0,5.0
+SERC,"severe weather, cold",215.0,85000.0,1,16,0,21.083333333333332
+SERC,"severe weather, cold, public appeal",14435.0,85000.0,1,7,0,3.033333333333333
+SERC,"severe weather, cold",215.0,85000.0,1,9,0,24.0
+RFC,"fuel supply emergency, natural gas",215.0,85000.0,1,10,0,46.016666666666666
+RFC,"severe weather, cold",215.0,85000.0,1,21,0,12.0
+SERC,"severe weather, cold",215.0,85000.0,1,6,0,2.5
+SERC,"severe weather, cold",215.0,85000.0,1,6,0,2.5
+RFC,"severe weather, cold",215.0,85000.0,1,6,0,0.016666666666666666
+RFC,"severe weather, cold",215.0,85000.0,1,22,0,0.016666666666666666
+RFC,"severe weather, cold",215.0,85000.0,1,20,0,24.25
+RFC,"severe weather, cold",200.0,62000.0,1,19,0,0.9833333333333333
+RFC,"severe weather, cold",215.0,85000.0,1,19,0,0.8833333333333333
+RFC,"severe weather, cold",215.0,85000.0,1,19,0,0.9
+RFC,"severe weather, cold",215.0,85000.0,1,19,0,0.9
+RFC,"severe weather, cold",215.0,85000.0,1,19,0,0.9
+RFC,vandalism,215.0,85000.0,1,14,0,0.016666666666666666
+TRE,"severe weather, cold",215.0,85000.0,1,7,0,25.983333333333334
+WECC,"vandalism, physical",215.0,85000.0,12,11,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,12,11,0,45.0
+WECC,"vandalism, physical",215.0,85000.0,12,9,0,3.0
+NPCC,"severe weather, winter storm",215.0,52500.0,12,15,0,44.2
+NPCC,"severe weather, winter storm",215.0,59000.0,12,6,1,65.71666666666667
+RFC,"severe weather, winter storm",215.0,50000.0,12,3,1,164.28333333333333
+RFC,"severe weather, winter storm",350.0,140735.0,12,6,1,70.7
+TRE,"fuel supply emergency, coal",215.0,85000.0,12,11,0,336.0
+TRE,"fuel supply emergency, coal",215.0,85000.0,12,11,0,336.0
+WECC,"vandalism, physical",215.0,85000.0,12,1,0,24.0
+SERC,"severe weather, winter storm",293.0,88000.0,12,6,0,7.466666666666667
+TRE,"severe weather, winter storm",215.0,881000.0,12,1,0,130.15
+WECC,"vandalism, physical",215.0,85000.0,12,8,0,0.03333333333333333
+WECC,load shedding,150.0,85000.0,12,5,0,11.283333333333333
+WECC,"vandalism, physical",215.0,85000.0,11,7,1,0.016666666666666666
+WECC,"severe weather, wind",150.0,89500.0,11,19,0,7.583333333333333
+WECC,"vandalism, physical",215.0,85000.0,11,3,0,0.016666666666666666
+RFC,"severe weather, thunderstorm",215.0,190000.0,11,14,1,7.983333333333333
+RFC,"severe weather, winter storm",215.0,325325.0,11,7,1,83.9
+RFC,"severe weather, thunderstorm",215.0,77346.0,11,16,1,25.683333333333334
+RFC,"severe weather, thunderstorm",215.0,61705.0,11,16,1,72.0
+RFC,"severe weather, thunderstorm",215.0,50000.0,11,16,1,96.0
+RFC,voltage reduction,38.0,7500.0,11,12,1,1.0833333333333333
+RFC,"severe weather, thunderstorm",215.0,75065.0,11,13,1,72.0
+RFC,"severe weather, tornado",535.0,61705.0,11,16,1,67.2
+SERC,"severe weather, tornado",215.0,200000.0,11,12,1,70.41666666666667
+WECC,"vandalism, physical",215.0,85000.0,11,15,1,0.016666666666666666
+WECC,islanding,55.0,48400.0,11,14,0,0.016666666666666666
+SPP,fuel supply emergency,215.0,85000.0,11,9,0,1.2666666666666666
+RFC,"vandalism, physical",215.0,85000.0,11,10,0,48.0
+NPCC,"vandalism, physical",215.0,85000.0,11,9,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,11,8,1,0.016666666666666666
+WECC,"severe weather, wind",215.0,105000.0,11,0,1,54.0
+RFC,"vandalism, physical",215.0,85000.0,11,13,0,0.016666666666666666
+TRE,"severe weather, hail",215.0,171117.0,10,4,1,18.0
+WECC,"vandalism, physical",215.0,85000.0,10,7,1,0.016666666666666666
+WECC,islanding,115.0,433.0,10,5,0,0.25
+WECC,"vandalism, physical",215.0,85000.0,10,14,1,7.466666666666667
+SERC,"vandalism, cyber",0.0,0.0,10,11,0,6.75
+SERC,"vandalism, physical",215.0,85000.0,10,14,0,4.0
+SPP,"vandalism, physical",215.0,9200.0,10,7,1,1.8333333333333333
+SERC,"vandalism, physical",215.0,85000.0,9,0,1,1.0
+RFC,"severe weather, thunderstorm",400.0,75000.0,9,16,0,96.0
+RFC,load shedding,105.0,85000.0,9,17,0,6.333333333333333
+RFC,"severe weather, thunderstorm",215.0,157000.0,8,19,0,6.0
+MRO,"islanding, severe weather",15.0,7000.0,8,14,0,0.5333333333333333
+WECC,"vandalism, physical",215.0,85000.0,8,9,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,8,20,0,0.016666666666666666
+RFC,"vandalism, physical",215.0,85000.0,8,7,0,0.016666666666666666
+RFC,"vandalism, physical",215.0,85000.0,8,12,0,1.8333333333333333
+WECC,"vandalism, physical",215.0,85000.0,8,8,0,3.15
+SERC,"vandalism, physical",215.0,85000.0,8,14,0,0.016666666666666666
+WECC,"severe weather, thunderstorm",685.0,124000.0,8,19,0,10.933333333333334
+TRE,"severe weather, thunderstorm",215.0,219681.0,8,16,0,31.0
+WECC,vandalism,215.0,85000.0,8,11,0,0.06666666666666667
+MRO,"severe weather, thunderstorm",220.0,51160.0,8,0,0,21.2
+WECC,"vandalism, physical",215.0,85000.0,8,14,0,22.5
+MRO,"fuel supply emergency, natural gas",215.0,85000.0,8,7,0,1.7333333333333334
+WECC,"vandalism, physical",215.0,85000.0,8,16,0,1.5333333333333334
+WECC,"islanding, severe weather",215.0,85000.0,8,18,0,0.16666666666666666
+WECC,"vandalism, physical",215.0,85000.0,8,3,1,1.0
+WECC,islanding,420.0,85000.0,8,18,0,0.7166666666666667
+NPCC,"vandalism, physical",215.0,85000.0,8,11,0,5.0
+FRCC,load shedding,297.0,104498.0,8,23,0,1.5
+WECC,"vandalism, physical",215.0,85000.0,7,13,0,0.08333333333333333
+SPP,"severe weather, thunderstorm",500.0,92748.0,7,23,0,28.866666666666667
+WECC,"vandalism, physical",215.0,85000.0,7,7,0,8.0
+NPCC,"severe weather, thunderstorm",215.0,74300.0,7,22,0,45.5
+RFC,"severe weather, thunderstorm",215.0,156627.0,7,18,0,15.0
+NPCC,"public appeal, severe weather, heat",215.0,85000.0,7,11,0,30.0
+WECC,equipment failure,200.0,123000.0,7,23,0,10.333333333333334
+WECC,"vandalism, physical",215.0,85000.0,7,3,0,0.7333333333333333
+NPCC,"fuel supply emergency, natural gas",417.0,85000.0,7,15,0,39.25
+WECC,"vandalism, physical",215.0,85000.0,7,10,0,0.016666666666666666
+WECC,"vandalism, physical",455.0,85000.0,7,23,0,64.03333333333333
+RFC,"severe weather, thunderstorm",215.0,122314.0,7,17,0,26.5
+NPCC,"vandalism, physical",0.0,0.0,7,14,0,0.25
+WECC,"vandalism, physical",215.0,2500.0,7,0,0,1.7666666666666666
+PR,"voltage reduction, generator trip",480.0,393000.0,7,12,0,0.7333333333333333
+WECC,"vandalism, physical",0.0,0.0,7,9,0,1.3
+WECC,load shedding,200.0,85000.0,7,14,0,73.16666666666667
+WECC,equipment failure,240.0,65255.0,6,18,0,2.7333333333333334
+RFC,"vandalism, physical",215.0,85000.0,6,17,0,0.016666666666666666
+NPCC,"vandalism, physical",215.0,85000.0,6,13,0,0.016666666666666666
+RFC,"vandalism, physical",215.0,85000.0,6,1,0,1.5833333333333333
+RFC,"severe weather, thunderstorm",215.0,138000.0,6,17,0,7.0
+RFC,"severe weather, thunderstorm",215.0,283451.0,6,19,0,22.266666666666666
+RFC,"severe weather, thunderstorm",215.0,86615.0,6,19,0,45.5
+WECC,"severe weather, fog",215.0,148000.0,6,21,1,4.25
+WECC,"vandalism, physical",215.0,85000.0,6,4,1,16.483333333333334
+WECC,"vandalism, physical",215.0,85000.0,6,16,1,1.55
+RFC,"vandalism, physical",215.0,85000.0,6,23,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,1100.0,6,7,0,4.566666666666666
+MRO,"severe weather, hail",215.0,193000.0,6,3,0,129.0
+MRO,"severe weather, hail",215.0,400000.0,6,17,0,60.35
+RFC,"vandalism, physical",215.0,85000.0,6,18,0,16.0
+WECC,islanding,215.0,85000.0,6,19,0,0.2
+WECC,islanding,6.0,85000.0,6,15,0,0.5333333333333333
+FRCC,load shedding,180.0,37.0,6,16,0,2.533333333333333
+SERC,"severe weather, thunderstorm",550.0,165798.0,6,20,0,26.0
+"RFC, SERC","severe weather, thunderstorm",215.0,90247.0,6,15,0,29.833333333333332
+SERC,"severe weather, thunderstorm",215.0,53000.0,6,17,0,24.75
+SERC,"severe weather, thunderstorm",1000.0,175000.0,6,13,0,28.3
+SERC,"severe weather, thunderstorm",900.0,283000.0,6,16,0,25.133333333333333
+RFC,"severe weather, thunderstorm",700.0,40000.0,6,15,0,0.5
+WECC,islanding,215.0,85000.0,6,12,0,0.7666666666666667
+SERC,"severe weather, thunderstorm",215.0,100000.0,5,19,0,24.5
+MRO,transmission interruption,102.0,6300.0,5,19,0,19.133333333333333
+SPP,"severe weather, tornado",215.0,127000.0,5,18,0,88.5
+SPP,"severe weather, thunderstorm",215.0,85000.0,5,1,0,0.5
+NPCC,vandalism,215.0,85000.0,5,10,0,0.016666666666666666
+NPCC,"severe weather, thunderstorm",215.0,61795.0,5,20,0,41.916666666666664
+RFC,"vandalism, physical",215.0,85000.0,5,9,0,0.016666666666666666
+SERC,"vandalism, physical",215.0,85000.0,5,0,0,0.03333333333333333
+NPCC,"vandalism, physical",215.0,85000.0,5,13,0,5.0
+PR,voltage reduction,280.0,197287.0,5,10,0,0.1
+SERC,"load shedding, generator trip",103.0,21800.0,5,17,0,3.783333333333333
+SPP,"severe weather, tornado",215.0,41306.0,5,15,0,50.0
+RFC,vandalism,215.0,85000.0,5,8,0,0.016666666666666666
+RFC,vandalism,215.0,85000.0,5,14,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,5,0,0,13.966666666666667
+NPCC,vandalism,215.0,85000.0,5,10,0,1.2833333333333334
+WECC,islanding,215.0,85000.0,5,13,0,3.0
+WECC,islanding,215.0,85000.0,5,6,0,3.25
+WECC,islanding,123.0,35230.0,5,9,0,0.03333333333333333
+WECC,vandalism,0.0,0.0,4,16,0,18.916666666666668
+RFC,vandalism,215.0,85000.0,4,11,0,0.016666666666666666
+WECC,islanding,80.0,1.0,4,0,0,3.25
+SERC,"vandalism, physical",215.0,85000.0,4,2,1,10.316666666666666
+RFC,"severe weather, wind",215.0,99188.0,4,15,0,60.5
+SERC,"vandalism, physical",215.0,85000.0,4,15,0,1.2833333333333334
+WECC,vandalism,215.0,0.0,4,1,0,61.63333333333333
+RFC,vandalism,215.0,85000.0,4,11,0,0.016666666666666666
+WECC,vandalism,0.0,0.0,4,11,0,2.9166666666666665
+NPCC,"vandalism, physical",215.0,85000.0,4,8,0,0.016666666666666666
+RFC,"vandalism, physical",215.0,85000.0,3,10,0,0.016666666666666666
+RFC,vandalism,215.0,85000.0,3,13,0,0.016666666666666666
+NPCC,"vandalism, physical",215.0,85000.0,3,10,0,1.9
+NPCC,vandalism,215.0,85000.0,3,7,1,2.0
+FRCC,"vandalism, physical",0.0,0.0,3,17,0,0.2833333333333333
+SERC,"severe weather, thunderstorm",800.0,240000.0,3,19,0,43.0
+PR,"load shedding, generator trip",350.0,262937.0,3,5,0,0.3333333333333333
+SERC,"severe weather, winter storm",400.0,233000.0,3,8,0,26.083333333333332
+PR,"equipment failure, transmission interruption",215.0,85000.0,3,9,0,12.183333333333334
+RFC,vandalism,215.0,85000.0,3,16,1,1.8833333333333333
+WECC,transmission interruption,300.0,58850.0,3,6,1,3.8333333333333335
+SERC,"severe weather, winter storm",215.0,56444.0,2,13,0,69.0
+WECC,vandalism,215.0,85000.0,2,11,0,0.5
+WECC,islanding,13850.0,6810.0,2,16,0,20.9
+RFC,vandalism,215.0,85000.0,2,0,0,0.016666666666666666
+NPCC,"fuel supply emergency, petroleum",1.0,1.0,2,17,0,48.18333333333333
+PR,"voltage reduction, generator trip",350.0,85000.0,2,19,1,0.48333333333333334
+WECC,"vandalism, equipment failure",215.0,85000.0,2,8,1,6.5
+NPCC,"severe weather, winter storm",215.0,50000.0,2,20,0,72.5
+RFC,equipment failure,140.0,52000.0,2,11,0,2.65
+NPCC,"severe weather, winter storm",215.0,50000.0,2,20,0,79.08333333333333
+RFC,vandalism,215.0,0.0,2,8,0,1.25
+WECC,vandalism,215.0,85000.0,2,21,1,1.0
+NPCC,"severe weather, wind",75.0,75000.0,1,6,0,3.5
+SERC,"severe weather, wind",188.0,119000.0,1,3,0,1.7166666666666666
+WECC,"vandalism, physical",215.0,85000.0,1,16,0,1.2333333333333334
+RFC,"severe weather, wind",215.0,146500.0,1,3,1,74.75
+SERC,distribution interruption,40.0,12000.0,1,20,0,0.75
+RFC,"severe weather, winter storm",215.0,127000.0,1,18,0,73.38333333333334
+SERC,"severe weather, winter storm",215.0,80000.0,1,19,0,46.96666666666667
+WECC,"vandalism, physical",0.0,0.0,1,16,0,2.683333333333333
+MRO,"vandalism, physical",215.0,85000.0,1,7,0,27.283333333333335
+SERC,transmission interruption,40.0,12000.0,12,14,0,2.15
+SERC,"severe weather, thunderstorm",3.0,1200.0,12,14,0,4.833333333333333
+TRE,"severe weather, cold, wind",294.0,262000.0,12,9,0,31.0
+SPP,"severe weather, winter storm",215.0,242509.0,12,0,0,87.5
+WECC,"vandalism, physical",0.0,0.0,12,6,0,0.08333333333333333
+WECC,load shedding,390.0,85000.0,12,21,0,0.21666666666666667
+WECC,"vandalism, physical",0.0,0.0,12,12,0,0.4666666666666667
+WECC,"severe weather, winter storm",250.0,125000.0,12,5,1,51.666666666666664
+NPCC,"vandalism, physical",0.0,0.0,11,13,0,0.55
+RFC,"vandalism, physical",215.0,85000.0,11,15,0,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,11,12,0,0.016666666666666666
+RFC,"vandalism, physical",215.0,85000.0,11,14,0,0.016666666666666666
+TRE,fuel supply emergency,1231.0,0.0,11,10,1,24.0
+MRO,"vandalism, cyber",215.0,85000.0,11,21,0,0.2833333333333333
+NPCC,"vandalism, physical",0.0,0.0,11,5,0,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,11,9,0,0.016666666666666666
+NPCC,"vandalism, physical",0.0,0.0,11,14,0,0.45
+NPCC,"vandalism, physical",0.0,0.0,11,9,0,2.6666666666666665
+RFC,"severe weather, storm",215.0,133777.0,10,2,0,68.0
+WECC,"vandalism, physical",215.0,85000.0,10,15,0,0.016666666666666666
+NPCC,vandalism,0.0,0.0,10,13,0,0.08333333333333333
+RFC,"vandalism, physical",0.0,0.0,10,0,0,0.03333333333333333
+RFC,"severe weather, hurricane/tropical storm",0.0,208000.0,10,0,0,287.98333333333335
+RFC,"severe weather, hurricane/tropical storm",0.0,346000.0,10,16,0,175.98333333333332
+RFC,"severe weather, hurricane/tropical storm",0.0,270000.0,10,16,0,223.8
+RFC,"severe weather, hurricane/tropical storm",215.0,217000.0,10,12,0,155.0
+RFC,"severe weather, hurricane/tropical storm",215.0,85000.0,10,8,0,159.0
+RFC,"severe weather, hurricane/tropical storm",215.0,400000.0,10,18,0,148.65
+NPCC,"severe weather, hurricane/tropical storm",0.0,649075.0,10,15,0,148.75
+RFC,"severe weather, hurricane/tropical storm",520.0,156000.0,10,18,0,25.383333333333333
+NPCC,"severe weather, hurricane/tropical storm",0.0,818000.0,10,16,0,242.98333333333332
+NPCC,"severe weather, hurricane/tropical storm",215.0,50000.0,10,14,0,27.6
+RFC,"severe weather, hurricane/tropical storm",215.0,70000.0,10,9,0,105.0
+RFC,"severe weather, hurricane/tropical storm",215.0,150000.0,10,16,0,241.13333333333333
+NPCC,"severe weather, hurricane/tropical storm",215.0,50000.0,10,19,0,19.783333333333335
+WECC,"vandalism, physical",215.0,85000.0,10,15,0,0.016666666666666666
+NPCC,"severe weather, hurricane/tropical storm",0.0,632816.0,10,13,0,337.0
+NPCC,"severe weather, hurricane/tropical storm",215.0,50000.0,10,16,0,187.95
+NPCC,"severe weather, hurricane/tropical storm",215.0,371000.0,10,18,0,136.8
+RFC,"severe weather, hurricane/tropical storm",0.0,219000.0,10,17,0,41.78333333333333
+NPCC,"severe weather, hurricane/tropical storm",215.0,50000.0,10,16,0,42.25
+"NPCC, RFC","severe weather, hurricane/tropical storm",215.0,200000.0,10,18,0,111.98333333333333
+WECC,"vandalism, physical",0.0,0.0,10,9,0,0.016666666666666666
+"RFC, SERC","severe weather, storm",215.0,173273.0,10,19,0,82.0
+NPCC,"severe weather, hurricane/tropical storm",215.0,50000.0,10,14,0,58.75
+RFC,"severe weather, hurricane/tropical storm",215.0,850000.0,10,17,0,174.5
+RFC,"vandalism, physical",0.0,0.0,10,18,0,0.65
+WECC,"vandalism, physical",0.0,0.0,10,14,0,3.35
+RFC,"vandalism, physical",215.0,85000.0,10,0,0,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,10,15,0,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,10,0,0,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,10,0,0,0.016666666666666666
+RFC,transmission interruption,49.0,9800.0,10,9,0,0.1
+RFC,"vandalism, physical",0.0,0.0,10,0,0,0.016666666666666666
+NPCC,"vandalism, physical",0.0,0.0,10,14,0,0.016666666666666666
+WECC,islanding,3.0,2035.0,10,10,1,0.23333333333333334
+RFC,vandalism,0.0,0.0,10,0,0,0.016666666666666666
+RFC,vandalism,0.0,0.0,10,0,0,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,10,17,0,0.3333333333333333
+PR,voltage reduction,600.0,371526.0,9,21,0,1.0333333333333334
+RFC,"vandalism, physical",0.0,0.0,9,0,0,24.0
+WECC,islanding,0.0,0.0,9,13,0,0.9666666666666667
+SERC,"severe weather, thunderstorm",475.0,119000.0,9,15,1,27.883333333333333
+RFC,"severe weather, thunderstorm",215.0,65000.0,9,15,1,3.0833333333333335
+SERC,"severe weather, thunderstorm",215.0,64951.0,9,21,0,3.5
+WECC,islanding,0.0,0.0,9,10,0,0.5166666666666667
+SERC,"severe weather, hurricane/tropical storm",150.0,68018.0,8,6,0,31.116666666666667
+SPP,"severe weather, hurricane/tropical storm",215.0,95000.0,8,9,0,51.11666666666667
+SERC,"severe weather, hurricane/tropical storm",300.0,50000.0,8,9,0,51.0
+SERC,"severe weather, hurricane/tropical storm",215.0,770000.0,8,6,0,170.0
+FRCC,"severe weather, hurricane/tropical storm",215.0,440000.0,8,22,1,4.0
+WECC,"vandalism, physical",12.0,3314.0,8,8,1,3.433333333333333
+WECC,"severe weather, dust, load shedding",655.0,85000.0,8,15,0,3.8666666666666667
+WECC,"vandalism, physical",215.0,85000.0,8,12,1,4.25
+RFC,"severe weather, thunderstorm",215.0,325000.0,8,17,1,18.666666666666668
+RFC,"severe weather, thunderstorm",215.0,61413.0,8,4,1,3.3333333333333335
+WECC,islanding,5.0,127.0,8,3,1,0.43333333333333335
+RFC,"severe weather, thunderstorm",215.0,52702.0,7,17,0,24.0
+RFC,"severe weather, thunderstorm",215.0,65000.0,7,18,0,53.15
+RFC,"severe weather, thunderstorm",215.0,65112.0,7,18,0,24.0
+RFC,"severe weather, thunderstorm",215.0,57054.0,7,18,0,22.866666666666667
+RFC,"severe weather, thunderstorm",215.0,330000.0,7,7,0,14.5
+RFC,"severe weather, thunderstorm",215.0,82621.0,7,7,0,9.483333333333333
+SPP,"severe weather, equipment failure",220.0,70000.0,7,2,1,3.0166666666666666
+RFC,vandalism,215.0,85000.0,7,12,0,0.016666666666666666
+NPCC,"fuel supply emergency, coal",675.0,85000.0,7,10,0,288.5
+RFC,"severe weather, thunderstorm",480.0,103000.0,7,14,0,33.7
+RFC,"severe weather, thunderstorm",215.0,67000.0,7,16,0,2.75
+RFC,"severe weather, thunderstorm",215.0,181000.0,7,23,0,7.0
+SPP,public appeal,215.0,85000.0,7,11,0,1.0333333333333334
+WECC,energy deficiency alert,9896.0,85000.0,7,12,0,3.9833333333333334
+RFC,"severe weather, thunderstorm",215.0,64500.0,7,6,1,64.9
+RFC,"severe weather, thunderstorm",215.0,95400.0,7,18,1,49.016666666666666
+WECC,"fuel supply emergency, hydro",215.0,0.0,7,4,1,72.0
+WECC,vandalism,215.0,85000.0,7,15,0,0.016666666666666666
+RFC,"severe weather, thunderstorm",215.0,111000.0,7,0,0,44.5
+SERC,"severe weather, wind, storm",215.0,50001.0,7,19,0,21.0
+SERC,"equipment failure, severe weather, storm",48.0,6100.0,7,16,1,6.216666666666667
+SERC,severe weather,215.0,69106.0,7,17,1,4.5
+RFC,"severe weather, thunderstorm",215.0,320000.0,7,13,1,50.0
+RFC,"severe weather, thunderstorm",215.0,205000.0,6,1,1,184.3
+SERC,public appeal,215.0,85000.0,6,15,1,45.0
+RFC,"severe weather, thunderstorm",354.0,60000.0,6,22,1,33.68333333333333
+RFC,"severe weather, thunderstorm",0.0,86390.0,6,1,1,72.0
+RFC,"severe weather, thunderstorm",2946.0,4645572.0,6,17,0,78.73333333333333
+SERC,public appeal,45.0,7935.0,6,16,0,5.0
+RFC,"severe weather, thunderstorm",215.0,145000.0,6,19,0,192.71666666666667
+RFC,"severe weather, thunderstorm",500.0,175000.0,6,14,0,123.83333333333333
+PR,equipment failure,1800.0,900000.0,6,12,0,4.866666666666666
+RFC,"severe weather, thunderstorm",215.0,1355919.0,6,16,0,72.0
+SERC,"severe weather, thunderstorm",5000.0,880000.0,6,22,0,113.11666666666666
+RFC,"severe weather, thunderstorm",3000.0,425000.0,6,22,0,134.61666666666667
+RFC,"severe weather, thunderstorm",1465.0,600000.0,6,22,0,133.11666666666667
+RFC,"severe weather, thunderstorm",700.0,265000.0,6,18,0,159.6
+RFC,"severe weather, thunderstorm",215.0,109000.0,6,23,0,2.5
+SERC,"severe weather, wind, rain",600.0,190000.0,6,16,0,21.683333333333334
+NPCC,load shedding,51.0,29250.0,6,18,1,0.5166666666666667
+MRO,"severe weather, thunderstorm",215.0,68200.0,6,4,0,42.5
+WECC,"fuel supply emergency, hydro",215.0,85000.0,6,5,0,48.0
+WECC,vandalism,0.0,0.0,6,16,0,5.233333333333333
+TRE,"severe weather, thunderstorm",920.0,175000.0,6,15,0,37.0
+SERC,"severe weather, thunderstorm",368.0,110591.0,6,19,0,19.166666666666668
+WECC,load shedding,120.0,30379.0,6,17,0,0.08333333333333333
+WECC,vandalism,215.0,85000.0,6,7,1,4.083333333333333
+RFC,"vandalism, physical",0.0,0.0,5,23,0,4.75
+WECC,"vandalism, physical",215.0,85000.0,5,18,0,1.1666666666666667
+SPP,"severe weather, thunderstorm",215.0,112000.0,5,20,0,37.416666666666664
+NPCC,"vandalism, physical",215.0,85000.0,5,15,0,26.15
+WECC,vandalism,215.0,85000.0,5,11,0,0.25
+RFC,"load shedding, severe weather, thunderstorm",420.0,1.0,5,17,0,0.35
+NPCC,vandalism,0.0,0.0,5,12,0,1.1666666666666667
+WECC,"vandalism, physical",215.0,85000.0,4,11,0,3.65
+RFC,"vandalism, physical",215.0,85000.0,4,8,0,4.6
+NPCC,"vandalism, physical",215.0,85000.0,4,15,1,5.116666666666666
+WECC,"vandalism, physical",215.0,85000.0,4,20,1,43.583333333333336
+TRE,"severe weather, thunderstorm",215.0,120377.0,4,14,0,14.0
+WECC,"vandalism, physical",215.0,85000.0,4,7,0,8.116666666666667
+WECC,"vandalism, physical",0.0,0.0,4,6,0,11.616666666666667
+RFC,"severe weather, wind",218.0,111393.0,4,15,0,58.233333333333334
+SERC,"vandalism, physical",215.0,85000.0,4,19,1,1.8
+WECC,"vandalism, physical",215.0,85000.0,4,8,0,8.366666666666667
+RFC,"vandalism, physical",0.0,0.0,4,14,1,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,4,12,1,0.016666666666666666
+RFC,"vandalism, physical",0.0,0.0,4,9,1,0.016666666666666666
+WECC,"vandalism, physical",215.0,85000.0,4,15,0,47.96666666666667
+WECC,"vandalism, physical",0.0,0.0,4,15,0,4.866666666666666
+NPCC,vandalism,0.0,0.0,4,11,0,0.25
+MRO,vandalism,0.0,0.0,4,20,1,36.016666666666666
+NPCC,"vandalism, physical",215.0,85000.0,3,11,0,0.3333333333333333
+RFC,islanding,215.0,0.0,3,12,0,0.016666666666666666
+TRE,"severe weather, thunderstorm",215.0,96000.0,3,8,0,5.0
+SERC,"vandalism, physical",215.0,85000.0,3,13,1,21.366666666666667
+RFC,"vandalism, physical",215.0,85000.0,3,1,1,5.516666666666667
+RFC,"severe weather, winter storm",50.0,140000.0,3,21,0,44.5
+RFC,"severe weather, winter storm",371.0,130000.0,3,21,0,67.5
+SERC,equipment failure,215.0,85000.0,3,13,0,1.75
+SERC,"severe weather, tornado",500.0,85000.0,3,12,0,71.4
+WECC,islanding,1.0,1.0,2,2,0,3.216666666666667
+WECC,"vandalism, physical",215.0,85000.0,2,11,0,0.4166666666666667
+TRE,"vandalism, physical",0.0,0.0,2,5,0,9.283333333333333
+NPCC,"vandalism, physical",0.0,0.0,2,23,0,1.8
+SERC,"severe weather, winter storm",215.0,90000.0,2,17,1,38.55
+SERC,"vandalism, cyber",215.0,85000.0,2,3,0,8.55
+WECC,"vandalism, physical",0.0,0.0,2,5,0,11.95
+WECC,"vandalism, physical",215.0,85000.0,2,19,0,20.666666666666668
+SERC,"vandalism, physical",215.0,85000.0,2,7,0,9.383333333333333
+WECC,"vandalism, physical",0.0,0.0,2,8,1,1.7166666666666666
+WECC,"severe weather, winter storm",1600.0,426000.0,1,7,0,32.0
+TRE,"vandalism, cyber",215.0,0.0,1,10,0,6.833333333333333
+WECC,"vandalism, physical",0.0,0.0,1,7,0,1.8
+NPCC,vandalism,215.0,85000.0,1,14,0,1.0
+SERC,load shedding,150.0,1.0,1,13,0,35.483333333333334
+SPP,vandalism,0.0,0.0,1,10,0,1.8333333333333333
+SPP,"vandalism, physical",215.0,85000.0,1,10,0,1.95
+WECC,"vandalism, physical",215.0,85000.0,12,9,0,0.016666666666666666
+WECC,"vandalism, physical",12.0,2500.0,12,7,0,1.0
+WECC,"vandalism, physical",215.0,85000.0,12,8,0,7.2
+RFC,"vandalism, physical",215.0,0.0,12,3,0,24.0
+WECC,"vandalism, physical",215.0,85000.0,12,8,0,7.75
+SERC,severe weather,240.0,60000.0,12,19,0,3.466666666666667
+MRO,public appeal,155.0,34500.0,12,8,0,12.0
+RFC,"vandalism, physical",0.0,0.0,12,17,0,17.433333333333334
+WECC,"vandalism, physical",215.0,85000.0,12,14,0,27.0
+TRE,"vandalism, physical",215.0,85000.0,12,16,0,4.25
+WECC,severe weather,215.0,91690.0,12,0,0,164.25
+WECC,severe weather,215.0,60000.0,12,10,0,27.183333333333334
+WECC,severe weather,300.0,100000.0,12,3,0,33.6
+WECC,vandalism,0.0,0.0,11,10,0,1.0
+WECC,severe weather,215.0,150000.0,11,16,0,41.06666666666667
+NPCC,vandalism,0.0,0.0,11,11,1,0.5
+RFC,severe weather,215.0,146721.0,10,12,1,130.05
+NPCC,severe weather,215.0,50000.0,10,16,1,101.23333333333333
+"NPCC, RFC",severe weather,215.0,74000.0,10,20,1,48.0
+RFC,severe weather,215.0,312359.0,10,8,1,226.98333333333332
+NPCC,severe weather,215.0,1418100.0,10,16,1,215.76666666666668
+RFC,severe weather,215.0,50000.0,10,8,1,222.01666666666668
+RFC,severe weather,215.0,109335.0,10,14,1,48.0
+RFC,severe weather,215.0,379000.0,10,9,1,219.01666666666668
+RFC,severe weather,125.0,197000.0,10,14,1,189.5
+NPCC,severe weather,215.0,145000.0,10,15,1,89.25
+NPCC,severe weather,215.0,161151.0,10,11,1,132.7
+RFC,vandalism,215.0,85000.0,10,1,0,1.6
+WECC,severe weather,215.0,204000.0,10,5,0,34.0
+RFC,"vandalism, physical",0.0,0.0,10,23,0,47.38333333333333
+RFC,"vandalism, physical",0.0,0.0,10,3,0,1.6666666666666667
+RFC,vandalism,0.0,0.0,10,3,0,7.133333333333334
+WECC,"vandalism, physical",215.0,85000.0,10,8,0,7.933333333333334
+WECC,vandalism,215.0,85000.0,9,18,0,21.266666666666666
+TRE,severe weather,215.0,65000.0,9,5,0,25.0
+NPCC,vandalism,215.0,85000.0,9,9,0,3.5
+WECC,vandalism,215.0,85000.0,9,16,1,23.716666666666665
+RFC,vandalism,215.0,0.0,9,14,0,0.016666666666666666
+PR,load shedding,600.0,319616.0,9,14,0,1.1666666666666667
+WECC,vandalism,215.0,85000.0,9,12,0,4.083333333333333
+WECC,vandalism,0.0,0.0,9,9,0,5.0
+NPCC,vandalism,215.0,0.0,9,14,0,4.3
+WECC,vandalism,215.0,85000.0,9,11,0,28.283333333333335
+RFC,vandalism,0.0,0.0,9,9,0,6.25
+WECC,vandalism,215.0,85000.0,9,19,0,20.116666666666667
+WECC,"transmission interruption, distribution interruption",7000.0,2000000.0,9,15,0,48.03333333333333
+NPCC,"vandalism, physical",0.0,0.0,9,0,0,10.7
+SERC,severe weather,177.0,53295.0,9,16,0,47.25
+RFC,severe weather,215.0,105000.0,9,14,1,124.0
+WECC,vandalism,215.0,85000.0,9,8,0,7.783333333333333
+WECC,"vandalism, physical",0.0,0.0,8,20,1,2.7333333333333334
+NPCC,severe weather,215.0,116000.0,8,12,1,0.016666666666666666
+NPCC,severe weather,215.0,50000.0,8,12,1,0.016666666666666666
+NPCC,severe weather,215.0,158000.0,8,7,1,24.0
+NPCC,severe weather,215.0,50000.0,8,5,1,144.0
+NPCC,severe weather,215.0,152261.0,8,5,1,48.0
+RFC,severe weather,110.0,284000.0,8,2,1,48.0
+RFC,severe weather,215.0,650000.0,8,0,1,48.0
+RFC,severe weather,500.0,665000.0,8,0,1,48.0
+NPCC,severe weather,215.0,99700.0,8,7,1,137.01666666666668
+NPCC,severe weather,215.0,100000.0,8,9,1,38.31666666666667
+NPCC,severe weather,215.0,180000.0,8,0,1,48.0
+RFC,severe weather,1114.0,760113.0,8,20,1,195.0
+SERC,severe weather,215.0,285465.0,8,2,1,68.55
+RFC,severe weather,215.0,264000.0,8,22,1,48.0
+RFC,severe weather,320.0,140000.0,8,22,1,42.0
+RFC,severe weather,215.0,220000.0,8,23,1,40.416666666666664
+SERC,severe weather,215.0,1000000.0,8,10,1,51.45
+SERC,severe weather,200.0,136000.0,8,19,1,42.516666666666666
+RFC,severe weather,215.0,165000.0,8,13,1,48.0
+RFC,severe weather,215.0,108000.0,8,23,1,33.0
+SERC,distribution interruption,2.0,1200.0,8,2,1,3.25
+RFC,severe weather,215.0,200717.0,8,0,0,48.0
+RFC,severe weather,215.0,107833.0,8,0,0,91.5
+SPP,severe weather,215.0,53064.0,8,14,0,7.15
+TRE,public appeal,0.0,0.0,8,13,0,125.66666666666667
+TRE,severe weather,485.0,79000.0,8,7,0,22.25
+TRE,public appeal,0.0,0.0,8,15,0,3.283333333333333
+SPP,public appeal,0.0,0.0,8,10,0,6.4
+WECC,"vandalism, physical",215.0,85000.0,8,10,0,5.916666666666667
+PR,severe weather,2200.0,931000.0,8,22,1,48.0
+RFC,severe weather,254.0,65000.0,8,17,1,74.3
+WECC,"vandalism, physical",215.0,85000.0,8,9,0,6.15
+WECC,vandalism,0.0,0.0,8,2,0,1.5833333333333333
+SERC,severe weather,215.0,181700.0,8,16,1,26.316666666666666
+WECC,vandalism,215.0,85000.0,8,10,0,6.566666666666666
+SPP,severe weather,215.0,54000.0,8,20,0,43.53333333333333
+WECC,vandalism,215.0,85000.0,8,9,0,6.416666666666667
+SPP,islanding,92.0,14500.0,8,19,0,16.4
+SPP,public appeal,215.0,85000.0,8,10,0,5.5
+SPP,public appeal,300.0,85000.0,8,16,0,7.183333333333334
+SPP,public appeal,0.0,0.0,8,16,0,4.5
+NPCC,"fuel supply emergency, coal",675.0,85000.0,8,10,0,384.0
+RFC,severe weather,215.0,71500.0,8,21,0,21.5
+SPP,public appeal,215.0,85000.0,8,10,0,23.016666666666666
+TRE,public appeal,0.0,0.0,8,15,0,100.0
+WECC,vandalism,215.0,85000.0,7,11,0,5.233333333333333
+RFC,severe weather,215.0,67900.0,7,20,0,55.65
+RFC,severe weather,215.0,201000.0,7,0,0,35.766666666666666
+SERC,"fuel supply emergency, coal",215.0,85000.0,7,7,0,24.0
+WECC,vandalism,215.0,85000.0,7,12,0,0.016666666666666666
+NPCC,vandalism,0.0,0.0,7,14,1,1.2166666666666666
+RFC,severe weather,215.0,169000.0,7,2,1,30.5
+NPCC,public appeal,215.0,85000.0,7,11,0,7.0
+RFC,load shedding,206.0,23000.0,7,11,0,5.866666666666666
+SERC,public appeal,215.0,85000.0,7,13,0,2.0
+RFC,public appeal,8881.0,85000.0,7,12,0,17.966666666666665
+WECC,vandalism,215.0,85000.0,7,9,0,7.333333333333333
+NPCC,vandalism,215.0,85000.0,7,11,0,3.25
+RFC,severe weather,215.0,197166.0,7,17,0,140.5
+TRE,public appeal,0.0,0.0,7,11,0,8.0
+WECC,load shedding,580.0,85000.0,7,17,0,4.733333333333333
+WECC,"vandalism, physical",215.0,85000.0,7,20,0,1.1666666666666667
+RFC,severe weather,215.0,120000.0,7,14,0,25.383333333333333
+RFC,severe weather,254.0,103000.0,7,9,0,1.4166666666666667
+RFC,severe weather,215.0,85000.0,7,11,0,21.0
+RFC,"vandalism, cyber",215.0,85000.0,7,10,0,71.0
+NPCC,vandalism,215.0,85000.0,7,9,0,0.016666666666666666
+WECC,vandalism,0.0,0.0,7,10,0,0.95
+SERC,severe weather,150.0,51580.0,7,18,0,3.0
+RFC,severe weather,215.0,182000.0,7,20,1,97.75
+RFC,vandalism,215.0,0.0,7,16,0,6.0
+MRO,severe weather,215.0,70000.0,7,17,0,51.0
+NPCC,vandalism,0.0,0.0,7,8,0,0.016666666666666666
+WECC,load shedding,5299.0,160000.0,6,14,0,9.233333333333333
+RFC,severe weather,215.0,121000.0,6,22,0,18.5
+SPP,public appeal,0.0,0.0,6,11,0,6.566666666666666
+TRE,public appeal,0.0,0.0,6,15,0,4.0
+SERC,"severe weather, thunderstorm",215.0,80000.0,6,0,0,49.0
+SERC,"severe weather, thunderstorm",300.0,90160.0,6,18,1,19.0
+SPP,public appeal,215.0,85000.0,6,16,1,15.216666666666667
+SERC,"severe weather, thunderstorm",340.0,102275.0,6,18,0,7.0
+NPCC,vandalism,0.0,0.0,6,8,0,0.8333333333333334
+SERC,"severe weather, thunderstorm",316.0,75101.0,6,19,0,6.0
+RFC,severe weather,215.0,56000.0,6,18,0,12.5
+RFC,"severe weather, thunderstorm",215.0,300000.0,6,21,0,28.25
+SPP,public appeal,215.0,85000.0,6,16,1,55.233333333333334
+SERC,"severe weather, thunderstorm",300.0,70000.0,6,17,1,4.55
+SERC,"severe weather, thunderstorm",312.0,93828.0,6,15,1,24.2
+WECC,vandalism,215.0,85000.0,6,16,0,14.5
+SERC,"severe weather, thunderstorm",563.0,169000.0,6,19,0,10.75
+SERC,"severe weather, thunderstorm",300.0,70135.0,6,19,0,6.466666666666667
+RFC,"severe weather, thunderstorm",250.0,56000.0,6,19,1,1.5
+NPCC,"severe weather, thunderstorm",0.0,100000.0,6,17,0,18.15
+RFC,"severe weather, thunderstorm",215.0,169000.0,6,4,0,7.5
+RFC,severe weather,215.0,52747.0,6,14,0,16.0
+SPP,public appeal,215.0,13000.0,6,15,0,48.0
+SPP,load shedding,450.0,162000.0,6,0,0,3.033333333333333
+WECC,islanding,10.0,5314.0,6,20,1,0.8833333333333333
+TRE,"severe weather, thunderstorm",473.0,78000.0,6,5,1,20.0
+WECC,vandalism,215.0,420.0,6,1,1,2.1333333333333333
+SERC,severe weather,0.0,50465.0,6,23,0,40.25
+RFC,severe weather,250.0,113000.0,5,18,1,51.5
+RFC,severe weather,150.0,120001.0,5,19,0,22.066666666666666
+SERC,transmission interruption,30.0,10000.0,5,1,0,5.0
+SERC,severe weather,729.0,218783.0,5,18,0,34.233333333333334
+RFC,severe weather,200.0,141000.0,5,22,0,60.766666666666666
+SPP,severe weather,215.0,54000.0,5,16,0,48.25
+SERC,severe weather,790.0,175000.0,5,16,0,20.083333333333332
+RFC,"vandalism, physical",0.0,0.0,5,9,0,24.166666666666668
+RFC,severe weather,1024.0,215387.0,5,16,0,55.233333333333334
+SERC,severe weather,215.0,70000.0,5,12,0,48.0
+SPP,severe weather,200.0,20000.0,5,17,1,210.86666666666667
+WECC,"vandalism, physical",56.0,85000.0,5,17,1,25.566666666666666
+SERC,severe weather,300.0,71000.0,5,0,0,17.083333333333332
+MRO,vandalism,0.0,0.0,5,15,0,22.033333333333335
+NPCC,vandalism,0.0,0.0,5,11,0,0.5
+NPCC,vandalism,0.0,0.0,5,13,0,1.25
+RFC,severe weather,215.0,58000.0,5,22,0,16.066666666666666
+RFC,"load shedding, islanding",585.0,78213.0,5,3,0,34.75
+RFC,"vandalism, physical",630.0,85000.0,5,4,0,2.533333333333333
+WECC,vandalism,0.0,0.0,5,6,0,3.566666666666667
+RFC,vandalism,0.0,0.0,5,12,0,3.3333333333333335
+RFC,"vandalism, physical",0.0,0.0,5,13,0,0.2833333333333333
+NPCC,"vandalism, physical",0.0,0.0,5,12,0,48.0
+PR,severe weather,220.0,62000.0,5,17,0,2.9
+WECC,vandalism,0.0,0.0,5,8,0,1.9
+RFC,severe weather,215.0,86000.0,4,5,0,61.5
+WECC,equipment failure,960.0,85000.0,4,16,0,0.016666666666666666
+SERC,severe weather,215.0,612000.0,4,10,0,54.483333333333334
+SERC,severe weather,1422.0,426640.0,4,8,0,128.05
+SERC,severe weather,0.0,69000.0,4,22,0,12.0
+SPP,severe weather,50.0,13000.0,4,18,0,46.766666666666666
+WECC,vandalism,0.0,0.0,4,13,0,0.9333333333333333
+SPP,severe weather,120.0,85000.0,4,5,0,28.166666666666668
+SERC,severe weather,215.0,55000.0,4,9,0,48.0
+SPP,severe weather,215.0,141700.0,4,17,0,48.5
+SERC,equipment failure,140.0,85000.0,4,16,0,0.7666666666666667
+SERC,severe weather,0.0,55000.0,4,21,0,2.0
+RFC,vandalism,215.0,85000.0,4,19,0,192.08333333333334
+WECC,vandalism,0.0,0.0,4,7,0,9.583333333333334
+RFC,"severe weather, wind",215.0,165711.0,4,2,0,34.0
+SERC,equipment failure,33.0,11000.0,4,8,0,0.11666666666666667
+SERC,severe weather,215.0,80000.0,4,20,0,2.0
+SERC,severe weather,22.0,85000.0,4,23,0,20.016666666666666
+SERC,severe weather,300.0,105000.0,4,23,0,42.5
+WECC,vandalism,0.0,0.0,4,14,0,2.05
+SERC,severe weather,100.0,64000.0,4,22,0,3.2666666666666666
+SERC,severe weather,215.0,220000.0,4,14,1,26.233333333333334
+WECC,vandalism,0.0,0.0,4,17,0,0.18333333333333332
+SERC,severe weather,1200.0,256000.0,4,2,0,69.0
+SERC,severe weather,674.0,303434.0,4,21,0,26.5
+SERC,severe weather,215.0,74645.0,4,19,0,25.0
+RFC,severe weather,215.0,52920.0,4,19,0,17.0
+SERC,severe weather,300.0,73000.0,4,14,0,82.01666666666667
+SERC,severe weather,359.0,63000.0,4,11,0,84.23333333333333
+SERC,severe weather,300.0,63000.0,4,13,0,11.0
+SERC,"vandalism, cyber",0.0,0.0,4,20,1,42.61666666666667
+FRCC,severe weather,215.0,50000.0,3,14,0,33.483333333333334
+FRCC,severe weather,206.0,87000.0,3,11,0,9.0
+WECC,transmission interruption,295.0,165000.0,3,13,1,3.55
+RFC,"severe weather, storm",215.0,60596.0,3,18,0,10.416666666666666
+WECC,"severe weather, storm",150.0,54332.0,3,12,0,2.1666666666666665
+NPCC,vandalism,215.0,85000.0,3,0,0,1.5333333333333334
+WECC,"severe weather, storm",215.0,79000.0,3,9,1,24.266666666666666
+WECC,"severe weather, storm",91.0,128000.0,3,23,1,115.23333333333333
+RFC,vandalism,215.0,85000.0,3,9,0,5.666666666666667
+NPCC,vandalism,215.0,85000.0,3,7,0,3.3333333333333335
+TRE,"vandalism, physical",215.0,85000.0,3,18,0,1.2333333333333334
+RFC,"vandalism, cyber",215.0,85000.0,3,7,0,9.416666666666666
+WECC,severe weather,215.0,9000.0,3,14,1,25.433333333333334
+WECC,load shedding,15.0,6800.0,3,7,0,2.216666666666667
+TRE,"vandalism, physical",215.0,85000.0,3,12,0,17.95
+WECC,vandalism,215.0,0.0,3,2,1,53.1
+NPCC,"fuel supply emergency, coal",675.0,85000.0,3,8,0,97.5
+RFC,severe weather,215.0,93000.0,2,15,0,50.61666666666667
+SERC,severe weather,215.0,50000.0,2,15,0,2.6666666666666665
+WECC,"severe weather, winter storm",91.0,80000.0,2,8,0,81.5
+WECC,vandalism,0.0,0.0,2,10,0,0.25
+SPP,islanding,4.0,85000.0,2,16,0,0.05
+RFC,"severe weather, winter storm",262.0,160000.0,2,16,1,72.0
+RFC,"severe weather, storm",215.0,118000.0,2,12,1,15.5
+WECC,"vandalism, cyber",0.0,0.0,2,13,0,147.88333333333333
+WECC,"severe weather, storm",91.0,80000.0,2,1,0,56.8
+WECC,vandalism,0.0,0.0,2,14,0,2.1
+TRE,"severe weather, cold",215.0,85000.0,2,16,0,20.05
+TRE,"severe weather, winter storm",399.0,60000.0,2,3,0,5.45
+TRE,load shedding,400.0,86013.0,2,22,0,14.466666666666667
+WECC,"fuel supply emergency, natural gas",215.0,85000.0,2,15,0,21.0
+RFC,"severe weather, winter storm",215.0,213000.0,2,3,0,68.98333333333333
+WECC,load shedding,280.0,178000.0,2,7,0,14.983333333333333
+SPP,"fuel supply emergency, natural gas",215.0,85000.0,2,17,0,29.0
+TRE,load shedding,4000.0,1069730.0,2,5,0,28.283333333333335
+WECC,load shedding,3963.0,69000.0,2,6,0,3.5833333333333335
+RFC,"severe weather, winter storm",215.0,190000.0,2,21,0,17.0
+RFC,"severe weather, winter storm",215.0,158013.0,2,15,0,45.0
+RFC,"severe weather, winter storm",996.0,272880.0,1,22,0,62.0
+NPCC,"fuel supply emergency, coal",108.0,85000.0,1,17,0,60.0
+SERC,"severe weather, winter storm",600.0,150084.0,1,19,0,22.583333333333332
+RFC,"severe weather, winter storm",215.0,234326.0,1,18,0,70.53333333333333
+WECC,"vandalism, cyber",0.0,0.0,1,9,0,31.583333333333332
+RFC,vandalism,0.0,0.0,1,9,0,29.5
+RFC,"severe weather, winter storm",215.0,210000.0,1,17,0,111.0
+RFC,vandalism,0.0,0.0,1,3,0,7.616666666666666
+WECC,vandalism,0.0,0.0,1,13,0,0.16666666666666666
+WECC,vandalism,0.0,0.0,1,7,1,6.0
+FRCC,load shedding,150.0,20900.0,1,7,0,0.8666666666666667
+NPCC,"severe weather, winter storm",215.0,80000.0,1,6,0,8.0
+SERC,severe weather,215.0,42000.0,12,8,1,8.0
+WECC,severe weather,184.0,92090.0,12,5,1,41.0
+WECC,"transmission interruption, load shedding",464.0,85000.0,12,7,0,25.4
+WECC,islanding,9.0,6635.0,12,7,0,0.08333333333333333
+RFC,severe weather,210.0,60175.0,12,16,1,69.5
+WECC,islanding,22.0,7077.0,12,21,0,4.466666666666667
+WECC,islanding,22.0,7077.0,11,14,0,4.183333333333334
+WECC,"severe weather, winter storm",420.0,123535.0,11,23,0,45.0
+WECC,"severe weather, winter storm",75.0,60000.0,11,1,1,87.11666666666666
+WECC,"severe weather, wind",391.0,149256.0,11,23,0,3.2333333333333334
+MRO,"severe weather, winter storm",215.0,60000.0,11,15,1,31.0
+NPCC,"severe weather, winter storm, wind",215.0,60863.0,11,6,0,11.216666666666667
+WECC,islanding,20.0,4.0,11,15,1,2.25
+WECC,"transmission interruption, equipment failure, load shedding",215.0,85000.0,11,9,0,1.0166666666666666
+WECC,load shedding,500.0,85000.0,10,22,1,3.316666666666667
+WECC,islanding,16.0,2674.0,10,17,0,0.18333333333333332
+MRO,"severe weather, wind",215.0,63000.0,10,4,0,8.0
+RFC,"severe weather, wind",240.0,285000.0,10,8,0,47.0
+RFC,"severe weather, wind",215.0,127000.0,10,17,0,35.0
+MRO,"severe weather, wind",215.0,70000.0,10,20,0,50.0
+RFC,"severe weather, thunderstorm",215.0,192106.0,10,9,0,50.0
+WECC,"severe weather, wind, rain",215.0,73514.0,10,5,0,48.25
+WECC,load shedding,595.0,85000.0,9,15,0,2.95
+RFC,"severe weather, thunderstorm",389.0,82861.0,9,17,0,53.86666666666667
+WECC,load shedding,526.0,85000.0,9,6,0,16.8
+RFC,"severe weather, thunderstorm",156.0,52000.0,9,16,0,79.86666666666666
+RFC,"severe weather, thunderstorm",215.0,138000.0,9,21,0,16.983333333333334
+SERC,low flying helicopter,215.0,85000.0,9,17,0,0.5
+TRE,"severe weather, hurricane/tropical storm",215.0,340350.0,9,14,0,11.416666666666666
+WECC,islanding,31.0,15000.0,9,10,0,2.4
+TRE,severe weather,746.0,81586.0,8,17,0,15.666666666666666
+RFC,severe weather,340.0,80000.0,8,18,0,93.5
+MRO,public appeal,30.0,7600.0,8,15,0,6.466666666666667
+RFC,severe weather,215.0,101003.0,8,6,0,14.25
+SPP,public appeal,65.0,85000.0,8,8,0,2.65
+Unknown,fuel supply emergency,215.0,85000.0,8,12,0,168.0
+RFC,"severe weather, thunderstorm",215.0,76729.0,8,15,0,6.5
+RFC,"severe weather, thunderstorm",215.0,145157.0,8,15,0,56.1
+SPP,public appeal,215.0,85000.0,8,12,0,10.0
+RFC,severe weather,215.0,37000.0,8,17,0,35.0
+RFC,"severe weather, thunderstorm",60.0,11186.0,8,16,0,55.25
+WECC,"fuel supply emergency, hydro",215.0,85000.0,8,12,0,11.0
+SERC,public appeal,215.0,85000.0,8,12,0,46.25
+SERC,public appeal,215.0,85000.0,8,12,0,46.25
+SERC,public appeal,215.0,85000.0,8,12,0,46.25
+SPP,public appeal,215.0,85000.0,8,12,0,46.25
+SERC,"severe weather, thunderstorm",215.0,55000.0,7,17,0,2.4
+WECC,"load shedding, wild fire",522.0,85000.0,7,18,0,0.7833333333333333
+WECC,"load shedding, wild fire",522.0,85000.0,7,18,0,0.7833333333333333
+RFC,severe weather,215.0,297700.0,7,15,1,128.33333333333334
+SERC,severe weather,900.0,81000.0,7,16,1,3.9166666666666665
+RFC,severe weather,480.0,124000.0,7,15,1,50.666666666666664
+WECC,public appeal,6.0,85000.0,7,10,0,37.916666666666664
+RFC,severe weather,400.0,82000.0,7,19,0,71.0
+NPCC,"severe weather, thunderstorm",215.0,50100.0,7,18,0,1.2666666666666666
+MRO,"severe weather, tornado",215.0,63000.0,7,20,1,49.5
+RFC,severe weather,540.0,127534.0,7,19,0,100.5
+RFC,equipment failure,215.0,43903.0,7,16,0,6.266666666666667
+RFC,equipment failure,95.0,18400.0,7,3,0,0.8333333333333334
+WECC,islanding,215.0,85000.0,6,23,0,2.033333333333333
+RFC,"severe weather, thunderstorm",215.0,355000.0,6,15,0,128.48333333333332
+RFC,"severe weather, thunderstorm",215.0,150000.0,6,15,0,117.0
+RFC,severe weather,215.0,300000.0,6,17,0,44.666666666666664
+RFC,"severe weather, thunderstorm",215.0,53000.0,6,17,0,8.55
+SERC,"public appeal, equipment failure",84.0,25159.0,6,15,0,3.433333333333333
+RFC,"severe weather, thunderstorm",400.0,50636.0,6,13,0,30.716666666666665
+RFC,severe weather,215.0,150000.0,6,20,0,95.5
+RFC,severe weather,215.0,400000.0,6,16,0,45.0
+RFC,severe weather,215.0,79000.0,6,20,0,62.75
+RFC,"severe weather, thunderstorm",215.0,100000.0,6,19,0,10.0
+RFC,"severe weather, thunderstorm",215.0,94345.0,6,15,0,33.0
+SPP,public appeal,215.0,85000.0,6,8,0,9.283333333333333
+SERC,public appeal,215.0,85000.0,6,9,0,7.783333333333333
+SERC,public appeal,215.0,85000.0,6,9,0,7.166666666666667
+SPP,public appeal,215.0,85000.0,6,9,0,7.166666666666667
+MRO,islanding,215.0,85000.0,6,10,0,0.21666666666666667
+NPCC,voltage reduction,215.0,85000.0,6,11,0,0.35
+SERC,transmission interruption,215.0,4196.0,6,14,0,0.7
+TRE,"severe weather, thunderstorm",215.0,79741.0,6,11,0,6.0
+WECC,load shedding,300.0,31000.0,6,18,0,6.516666666666667
+WECC,islanding,3.0,2650.0,6,4,1,0.8333333333333334
+TRE,severe weather,215.0,126000.0,6,20,0,35.7
+RFC,load shedding,500.0,1.0,6,22,0,386.45
+"RFC, SERC",public appeal,215.0,85000.0,5,11,0,3.25
+WECC,breaker trip,318.0,85000.0,5,8,0,14.516666666666667
+SERC,"severe weather, thunderstorm",215.0,50500.0,5,14,1,172.83333333333334
+SERC,generator trip,215.0,85000.0,4,15,0,4.916666666666667
+RFC,"severe weather, thunderstorm",15.0,120000.0,4,17,0,47.75
+WECC,load shedding,324.0,290000.0,3,23,0,0.9333333333333333
+WECC,load shedding,324.0,85000.0,3,23,0,0.65
+NPCC,"severe weather, wind, rain",50.0,50246.0,3,12,1,56.083333333333336
+RFC,"severe weather, wind, rain",215.0,177528.0,3,1,1,89.66666666666667
+NPCC,"severe weather, wind, rain",215.0,153000.0,3,15,1,97.0
+RFC,"severe weather, wind, rain",100.0,360000.0,3,18,1,162.98333333333332
+NPCC,"severe weather, wind, rain",215.0,173000.0,3,18,1,159.0
+RFC,"severe weather, wind, flooding",215.0,180000.0,3,16,1,56.0
+Unknown,"severe weather, winter storm",215.0,65000.0,2,0,0,44.983333333333334
+NPCC,"severe weather, winter storm",215.0,55000.0,2,17,0,122.0
+NPCC,"severe weather, winter storm",510.0,509606.0,2,23,0,88.78333333333333
+NPCC,"severe weather, winter storm",215.0,150000.0,2,22,0,42.0
+WECC,load shedding,1000.0,85000.0,2,20,0,7.516666666666667
+RFC,"severe weather, winter storm",900.0,190000.0,2,10,1,2.0
+SPP,"severe weather, winter storm",215.0,52999.0,2,5,0,12.0
+TRE,"severe weather, winter storm",215.0,500000.0,2,12,0,105.0
+RFC,"severe weather, winter storm",215.0,223000.0,2,18,0,118.0
+RFC,"severe weather, winter storm",215.0,58491.0,2,8,1,1.0
+SERC,"severe weather, winter storm",600.0,104736.0,2,2,1,28.5
+SERC,"severe weather, winter storm",500.0,74000.0,2,18,0,46.2
+RFC,"severe weather, winter storm",215.0,221000.0,2,15,0,193.0
+RFC,"severe weather, winter storm",215.0,97651.0,2,19,0,164.76666666666668
+RFC,"severe weather, winter storm",215.0,57000.0,2,22,0,157.5
+RFC,"severe weather, winter storm",215.0,102225.0,2,23,0,27.133333333333333
+SPP,"severe weather, winter storm, islanding",30.0,0.0,2,14,0,2.466666666666667
+SPP,"severe weather, winter storm",215.0,68705.0,1,12,0,120.0
+WECC,"severe weather, storm",215.0,147223.0,1,13,0,101.16666666666667
+WECC,"severe weather, storm",2650.0,50000.0,1,14,0,24.5
+WECC,"severe weather, storm",300.0,30000.0,1,7,0,4.9
+WECC,"severe weather, storm",290.0,1700000.0,1,11,0,236.5
+"FRCC, SERC","load shedding, public appeal",215.0,85000.0,1,3,0,6.2
+SERC,public appeal,215.0,85000.0,1,18,0,48.0
+RFC,severe weather,215.0,403913.0,12,20,0,169.5
+SERC,severe weather,215.0,47000.0,12,22,0,24.333333333333332
+RFC,severe weather,215.0,65562.0,12,17,0,38.25
+RFC,severe weather,215.0,48102.0,12,13,0,16.883333333333333
+WECC,"load shedding, public appeal",215.0,85000.0,12,6,0,5.433333333333334
+WECC,severe weather,215.0,140000.0,12,1,0,58.0
+WECC,equipment failure,400.0,85000.0,12,22,0,6.0
+WECC,equipment failure,630.0,85000.0,11,6,0,3.75
+SERC,"severe weather, hurricane/tropical storm",400.0,335000.0,11,18,0,33.666666666666664
+WECC,"severe weather, wind",90.0,94000.0,10,15,0,2.0833333333333335
+WECC,"severe weather, winter storm",101.0,35500.0,10,12,0,1.7666666666666666
+WECC,"severe weather, wind, rain",350.0,859554.0,10,16,0,6.5
+WECC,transmission interruption,180.0,85000.0,10,18,0,0.6666666666666666
+SERC,"severe weather, winter storm",215.0,56000.0,10,22,0,41.25
+RFC,"severe weather, storm",215.0,75000.0,10,5,0,65.25
+MRO,islanding,373.0,18.0,8,11,1,3.0166666666666666
+RFC,islanding,84.0,0.0,8,22,1,0.9833333333333333
+TRE,"severe weather, thunderstorm",544.0,80000.0,8,19,0,13.0
+RFC,"severe weather, thunderstorm",215.0,58156.0,8,19,1,14.466666666666667
+RFC,"severe weather, wind, rain",215.0,137000.0,8,23,0,95.0
+TRE,public appeal,215.0,85000.0,8,15,0,4.0
+RFC,"severe weather, thunderstorm",50.0,63700.0,8,13,0,103.25
+RFC,"severe weather, wind",215.0,70264.0,8,2,1,34.86666666666667
+WECC,equipment failure,316.0,85000.0,7,20,0,0.25
+SERC,equipment failure,215.0,85000.0,7,5,0,0.7
+WECC,generator trip,136.0,1.0,7,5,0,3.15
+WECC,"severe weather, thunderstorm",150.0,86058.0,7,21,0,45.166666666666664
+TRE,"severe weather, thunderstorm",51.0,73000.0,7,19,1,26.0
+SPP,public appeal,215.0,85000.0,7,13,0,5.0
+SPP,public appeal,215.0,85000.0,7,13,0,5.0
+SPP,public appeal,215.0,85000.0,7,13,0,5.0
+TRE,public appeal,215.0,85000.0,7,13,0,5.5
+TRE,public appeal,215.0,85000.0,7,15,0,3.5
+NPCC,islanding,0.0,0.0,7,22,0,2.683333333333333
+NPCC,"severe weather, thunderstorm",215.0,50752.0,6,17,0,64.0
+RFC,"severe weather, thunderstorm",327.0,85000.0,6,1,0,32.0
+RFC,"severe weather, wind, rain",215.0,118000.0,6,15,0,76.5
+TRE,public appeal,215.0,85000.0,6,15,0,3.7333333333333334
+SERC,public appeal,215.0,85000.0,6,13,0,8.5
+SERC,"severe weather, storm",215.0,245000.0,6,13,0,10.983333333333333
+RFC,"severe weather, storm",75.0,99000.0,6,0,0,70.98333333333333
+WECC,fuel supply emergency,300.0,0.0,6,23,0,3.0
+SERC,"severe weather, storm",860.0,136000.0,6,16,0,2.2666666666666666
+SERC,"severe weather, thunderstorm",290.0,102000.0,6,22,0,20.0
+SERC,"severe weather, thunderstorm",215.0,81645.0,6,17,0,78.23333333333333
+TRE,"severe weather, storm",215.0,800000.0,6,18,0,88.0
+RFC,"severe weather, thunderstorm",60.0,85091.0,6,17,0,35.583333333333336
+WECC,islanding,1.0,70.0,6,13,0,6.666666666666667
+SERC,"equipment failure, transmission interruption",342.0,1.0,5,9,0,10.866666666666667
+SERC,"severe weather, thunderstorm",266.0,83000.0,5,7,0,1.5
+SERC,"severe weather, thunderstorm",300.0,68800.0,5,13,0,153.83333333333334
+TRE,"severe weather, wind",176.0,158000.0,4,15,0,20.0
+RFC,"severe weather, wind, rain",215.0,125000.0,4,14,1,82.5
+SERC,unknown,32.0,11000.0,4,11,0,0.2
+WECC,load shedding,512.0,280000.0,4,17,0,2.066666666666667
+WECC,equipment failure,244.0,93300.0,4,16,0,8.066666666666666
+SERC,"severe weather, thunderstorm",162.0,56679.0,4,22,0,4.5
+RFC,"severe weather, winter storm",75.0,70793.0,4,1,0,59.0
+WECC,unknown,150.0,85000.0,3,22,1,1.4833333333333334
+RFC,public appeal,350.0,0.0,3,22,0,22.283333333333335
+SERC,"severe weather, winter storm",210.0,217000.0,3,22,1,44.0
+SERC,"severe weather, winter storm",1000.0,180000.0,3,20,1,43.2
+WECC,"equipment failure, transmission interruption",250.0,132000.0,3,0,1,2.75
+SERC,severe weather,75.0,60000.0,3,16,1,7.416666666666667
+NPCC,"severe weather, winter storm",215.0,131000.0,2,2,0,35.13333333333333
+RFC,"severe weather, wind",168.0,184000.0,2,2,0,48.5
+RFC,"severe weather, wind",168.0,184000.0,2,2,0,3.5
+RFC,"severe weather, wind",130.0,132000.0,2,8,0,86.0
+RFC,"severe weather, thunderstorm",215.0,374644.0,2,18,0,121.86666666666666
+RFC,"severe weather, thunderstorm",215.0,279813.0,2,18,0,47.0
+RFC,"severe weather, thunderstorm",350.0,63000.0,2,21,0,15.0
+TRE,"severe weather, wind",350.0,64801.0,2,2,0,9.5
+RFC,"severe weather, thunderstorm",215.0,78000.0,2,19,0,16.0
+RFC,"severe weather, winter storm",300.0,1.0,1,0,0,69.16666666666667
+RFC,"severe weather, winter storm",215.0,53600.0,1,10,0,59.333333333333336
+RFC,"severe weather, winter storm",215.0,53700.0,1,7,0,384.21666666666664
+RFC,"severe weather, winter storm",215.0,230300.0,1,3,0,389.05
+SERC,"severe weather, winter storm",215.0,109527.0,1,9,0,191.0
+RFC,"severe weather, winter storm",506.0,75000.0,1,6,0,204.0
+RFC,"severe weather, winter storm",21.0,3500.0,1,4,0,253.0
+RFC,"severe weather, winter storm",215.0,59402.0,1,15,0,41.28333333333333
+SERC,"severe weather, winter storm",350.0,3.0,1,7,0,204.33333333333334
+SERC,"severe weather, winter storm",200.0,62500.0,1,11,0,79.0
+SERC,"severe weather, winter storm",600.0,215700.0,1,21,0,33.0
+SERC,"severe weather, winter storm",600.0,190000.0,1,5,0,108.2
+SERC,"severe weather, winter storm",215.0,111818.0,1,13,0,171.23333333333332
+RFC,"severe weather, winter storm",215.0,383000.0,1,5,0,59.5
+SERC,"severe weather, winter storm",850.0,1.0,1,21,0,0.5333333333333333
+RFC,load shedding,50.0,9700.0,1,16,0,1.0833333333333333
+RFC,fuel supply emergency,215.0,85000.0,1,8,1,192.0
+FRCC,"equipment failure, transmission interruption",55.0,31000.0,1,23,0,11.65
+SERC,"severe weather, wind",300.0,70000.0,1,17,0,3.0833333333333335
+TRE,"severe weather, storm",215.0,157019.0,1,5,0,37.0
+RFC,load shedding,41.0,9700.0,12,16,0,0.5833333333333334
+RFC,"severe weather, wind",215.0,210517.0,12,4,1,85.25
+RFC,"severe weather, wind",215.0,230000.0,12,11,1,11.75
+HI,"severe weather, thunderstorm",1060.0,294000.0,12,18,0,22.783333333333335
+WECC,load shedding,110.0,50000.0,12,11,0,3.9
+RFC,"severe weather, winter storm",215.0,50000.0,12,9,0,23.333333333333332
+WECC,islanding,1.0,638.0,12,1,0,5.25
+RFC,"severe weather, winter storm",215.0,140000.0,12,8,0,75.5
+WECC,public appeal,5.0,0.0,12,15,1,185.78333333333333
+NPCC,"severe weather, winter storm",215.0,169757.0,12,8,0,49.11666666666667
+NPCC,"severe weather, winter storm",215.0,970000.0,12,1,0,239.0
+NPCC,"severe weather, winter storm",200.0,190000.0,12,2,0,178.76666666666668
+NPCC,"severe weather, winter storm",215.0,60000.0,12,18,0,78.0
+SERC,"severe weather, winter storm",215.0,91300.0,12,9,0,62.983333333333334
+WECC,"equipment failure, public appeal",32.0,3.0,12,17,0,3.3333333333333335
+RFC,transmission interruption,438.0,156729.0,12,17,0,10.75
+RFC,"wild fire, load shedding",135.0,53000.0,12,4,0,2.5
+WECC,"wild fire, load shedding",211.0,115500.0,11,9,1,0.5166666666666667
+WECC,load shedding,430.0,400000.0,11,11,0,0.65
+WECC,load shedding,250.0,140000.0,11,11,0,0.6833333333333333
+NPCC,"severe weather, storm",215.0,52000.0,10,23,1,32.0
+WECC,islanding,30.0,10000.0,9,14,0,0.05
+RFC,"severe weather, hurricane/tropical storm",546.0,160875.0,9,0,0,111.88333333333334
+RFC,"severe weather, wind",469.0,564728.0,9,17,1,192.18333333333334
+RFC,"severe weather, wind",70.0,18000.0,9,10,1,174.98333333333332
+RFC,"severe weather, hurricane/tropical storm",215.0,375000.0,9,11,1,5.0
+RFC,"severe weather, wind",430.0,245164.0,9,17,1,178.33333333333334
+MRO,"severe weather, hurricane/tropical storm",215.0,107000.0,9,7,1,103.5
+RFC,"severe weather, hurricane/tropical storm",215.0,875000.0,9,6,1,8.133333333333333
+RFC,"severe weather, wind",72.0,124596.0,9,17,1,115.63333333333334
+RFC,"severe weather, hurricane/tropical storm",1000.0,95000.0,9,14,1,70.0
+RFC,"severe weather, hurricane/tropical storm",600.0,105000.0,9,19,1,4.983333333333333
+RFC,"severe weather, wind",215.0,650000.0,9,16,1,151.0
+TRE,"severe weather, hurricane/tropical storm",215.0,238392.0,9,12,1,44.0
+SPP,"severe weather, hurricane/tropical storm",215.0,184501.0,9,16,1,75.73333333333333
+SERC,"severe weather, hurricane/tropical storm",40.0,50000.0,9,10,1,340.26666666666665
+TRE,"severe weather, hurricane/tropical storm",650.0,113247.0,9,20,0,359.0
+TRE,"severe weather, hurricane/tropical storm",8087.0,2142678.0,9,18,0,461.6333333333333
+TRE,"severe weather, hurricane/tropical storm",215.0,2504366.0,9,18,0,461.6333333333333
+SERC,"severe weather, hurricane/tropical storm",215.0,705000.0,9,5,0,55.25
+WECC,fuel supply emergency,300.0,0.0,9,22,0,2.4166666666666665
+SERC,"severe weather, hurricane/tropical storm",220.0,64463.0,9,14,1,1.85
+SERC,"severe weather, hurricane/tropical storm",215.0,57000.0,9,7,1,2.75
+SERC,"severe weather, hurricane/tropical storm",400.0,150000.0,9,10,0,296.8666666666667
+SERC,"severe weather, hurricane/tropical storm",215.0,246092.0,9,11,0,220.25
+SERC,fuel supply emergency,200.0,0.0,8,7,1,457.5
+SERC,"severe weather, hurricane/tropical storm",215.0,964000.0,8,19,1,62.0
+SERC,"severe weather, hurricane/tropical storm",110.0,87390.0,8,4,1,9.5
+RFC,"fuel supply emergency, coal",0.0,0.0,8,12,0,24.0
+FRCC,"severe weather, hurricane/tropical storm",215.0,430000.0,8,19,0,85.0
+FRCC,"severe weather, hurricane/tropical storm",215.0,101950.0,8,9,0,84.51666666666667
+PR,load shedding,225.0,100000.0,8,19,0,23.366666666666667
+TRE,"severe weather, thunderstorm, equipment failure",153.0,71823.0,8,5,1,2.1166666666666667
+PR,"load shedding, voltage reduction",300.0,200000.0,8,8,1,6.766666666666667
+WECC,public appeal,100.0,8000.0,8,12,0,4.133333333333334
+SPP,"fuel supply emergency, public appeal",0.0,0.0,8,12,1,8.766666666666667
+RFC,"severe weather, storm",0.0,63000.0,8,3,0,6.833333333333333
+RFC,severe weather,215.0,653000.0,8,18,0,38.0
+SERC,"severe weather, thunderstorm",215.0,59500.0,8,1,1,2.75
+SERC,"severe weather, thunderstorm",400.0,131115.0,8,20,1,9.5
+NPCC,"severe weather, thunderstorm, islanding",180.0,110000.0,7,7,0,10.3
+TRE,"severe weather, hurricane/tropical storm",703.0,211266.0,7,5,0,190.06666666666666
+RFC,"severe weather, thunderstorm",215.0,58000.0,7,3,0,64.53333333333333
+SPP,"load shedding, public appeal",215.0,85000.0,7,14,0,39.15
+RFC,"severe weather, thunderstorm",215.0,56000.0,7,3,0,24.5
+MRO,"severe weather, storm",170.0,185000.0,7,0,0,41.18333333333333
+WECC,generator trip,240.0,85000.0,7,14,0,2.9833333333333334
+WECC,"severe weather, heat, public appeal",0.0,0.0,7,12,0,76.75
+RFC,"severe weather, thunderstorm",215.0,56000.0,7,20,0,7.0
+RFC,severe weather,125.0,239663.0,7,15,0,93.0
+WECC,wild fire,208.0,200000.0,7,19,0,4.2
+WECC,wild fire,119.0,37784.0,7,19,0,5.566666666666666
+WECC,generator trip,160.0,85000.0,7,7,0,4.483333333333333
+MRO,"severe weather, wind",650.0,126000.0,6,16,0,1.0
+RFC,"severe weather, thunderstorm",215.0,53000.0,6,17,0,4.5
+FRCC,"load shedding, equipment failure",113.0,32593.0,6,16,0,6.6
+RFC,equipment failure,425.0,85000.0,6,13,0,0.016666666666666666
+RFC,"severe weather, thunderstorm",650.0,85000.0,6,16,1,0.16666666666666666
+WECC,"severe weather, thunderstorm, islanding",3.0,477.0,6,15,1,3.7333333333333334
+TRE,"severe weather, thunderstorm",215.0,234393.0,6,9,0,59.483333333333334
+TRE,"severe weather, thunderstorm, uncontrolled loss",276.0,37330.0,6,20,0,2.3333333333333335
+SPP,"severe weather, thunderstorm, islanding",560.0,18000.0,6,20,0,5.333333333333333
+SERC,"severe weather, thunderstorm",800.0,115000.0,6,16,0,7.066666666666666
+RFC,islanding,57.0,9700.0,6,19,1,1.6
+RFC,severe weather,215.0,165000.0,6,8,1,12.0
+RFC,"severe weather, flooding, uncontrolled loss",200.0,21000.0,6,15,0,144.5
+NPCC,uncontrolled loss,200.0,61000.0,6,13,0,0.8333333333333334
+NPCC,"severe weather, storm",50.0,60000.0,6,23,0,10.0
+SERC,load shedding,300.0,19.0,6,14,0,4.0
+NPCC,"severe weather, storm",400.0,68000.0,6,11,0,78.5
+RFC,"severe weather, thunderstorm",215.0,198000.0,6,19,0,92.98333333333333
+RFC,"severe weather, storm",215.0,248800.0,6,18,0,89.5
+RFC,equipment failure,215.0,75654.0,6,14,0,5.55
+SERC,load shedding,300.0,19.0,6,14,0,5.0
+RFC,severe weather,215.0,125000.0,6,9,1,21.5
+RFC,"severe weather, storm",500.0,150000.0,6,18,1,197.5
+RFC,"severe weather, thunderstorm",100.0,358000.0,6,15,0,136.7
+SERC,"severe weather, thunderstorm",850.0,253800.0,6,15,0,30.433333333333334
+RFC,"severe weather, storm",215.0,108000.0,6,15,0,62.5
+PR,"load shedding, voltage reduction",90.0,100948.0,6,15,0,0.5333333333333333
+RFC,"severe weather, thunderstorm",215.0,249408.0,6,15,0,10.0
+RFC,severe weather,634.0,157168.0,6,17,0,102.0
+SERC,load shedding,200.0,85000.0,5,14,0,5.916666666666667
+RFC,"severe weather, thunderstorm",215.0,70000.0,5,22,0,121.98333333333333
+RFC,"severe weather, storm",215.0,109000.0,5,9,0,13.5
+NPCC,"severe weather, thunderstorm",130.0,56400.0,5,14,0,1.8333333333333333
+RFC,"severe weather, storm",55.0,135000.0,5,0,0,47.983333333333334
+RFC,islanding,47.0,9700.0,5,16,1,3.8833333333333333
+SERC,"severe weather, thunderstorm",100.0,80539.0,5,6,1,32.5
+TRE,severe weather,215.0,488689.0,4,16,0,81.25
+SERC,"severe weather, thunderstorm",215.0,122600.0,4,12,0,4.483333333333333
+SERC,"severe weather, storm",200.0,157744.0,3,20,1,23.583333333333332
+SERC,"severe weather, wind",210.0,141130.0,3,14,1,7.75
+RFC,severe weather,215.0,168449.0,3,16,1,45.733333333333334
+SERC,"severe weather, thunderstorm",300.0,55267.0,3,21,0,1.25
+FRCC,"equipment failure, transmission interruption",3200.0,584384.0,2,13,0,3.033333333333333
+FRCC,load shedding,500.0,150000.0,2,13,0,2.5833333333333335
+SERC,"severe weather, thunderstorm",484.0,145380.0,2,5,0,10.0
+FRCC,load shedding,318.0,53965.0,2,13,0,1.5166666666666666
+FRCC,load shedding,140.0,47661.0,2,13,0,1.0166666666666666
+FRCC,load shedding,120.0,56000.0,2,13,0,0.6333333333333333
+RFC,fuel supply emergency,215.0,0.0,2,8,0,384.0
+WECC,islanding,10.0,10008.0,2,15,0,4.5
+WECC,load shedding,2818.0,74031.0,2,8,0,2.5166666666666666
+NPCC,"severe weather, winter storm",50.0,50462.0,2,18,0,17.283333333333335
+SERC,severe weather,215.0,54000.0,2,15,0,74.0
+RFC,severe weather,412.0,100969.0,2,4,1,64.71666666666667
+RFC,"severe weather, wind",215.0,97342.0,2,11,1,102.08333333333333
+SERC,"severe weather, wind",300.0,50718.0,2,18,1,9.966666666666667
+SERC,"severe weather, wind",170.0,114618.0,2,14,1,9.5
+RFC,"severe weather, wind",215.0,212560.0,2,11,1,12.6
+WECC,islanding,0.0,0.0,2,11,1,3.566666666666667
+SERC,severe weather,215.0,57000.0,2,9,0,2.0
+SERC,severe weather,215.0,76000.0,2,22,0,5.0
+WECC,equipment failure,215.0,85000.0,2,3,1,12.483333333333333
+WECC,equipment failure,215.0,85000.0,2,6,0,1.8166666666666667
+NPCC,"severe weather, wind",50.0,54316.0,1,3,0,59.733333333333334
+SERC,"severe weather, thunderstorm",215.0,110000.0,1,16,0,112.0
+RFC,"severe weather, winter storm",215.0,86915.0,1,22,0,68.5
+RFC,"severe weather, wind",380.0,45000.0,1,23,0,1.4166666666666667
+WECC,equipment failure,215.0,85000.0,1,5,0,7.283333333333333
+WECC,"severe weather, winter storm",500.0,2606931.0,1,4,0,253.0
+WECC,"severe weather, storm",300.0,150000.0,1,7,0,8.716666666666667
+RFC,"severe weather, storm",215.0,237000.0,12,1,1,20.0
+RFC,"severe weather, winter storm",50.0,134288.0,12,5,1,60.61666666666667
+PR,voltage reduction,0.0,0.0,12,20,0,0.4166666666666667
+MRO,"severe weather, winter storm",500.0,95000.0,12,4,0,227.5
+SPP,"severe weather, winter storm",215.0,256663.0,12,3,0,220.86666666666667
+PR,voltage reduction,0.0,0.0,12,14,0,3.6166666666666667
+NPCC,"fuel supply emergency, public appeal, voltage reduction",0.0,0.0,12,18,1,27.933333333333334
+NPCC,"severe weather, hurricane/tropical storm",100.0,62843.0,11,18,1,12.0
+WECC,"wild fire, load shedding",280.0,20345.0,10,6,0,4.033333333333333
+WECC,load shedding,240.0,104000.0,10,6,0,3.9833333333333334
+WECC,"wild fire, load shedding",199.0,68780.0,10,14,0,0.6166666666666667
+WECC,"wild fire, load shedding",700.0,300000.0,10,14,0,0.2833333333333333
+WECC,"wild fire, load shedding",451.0,90323.0,10,14,0,0.35
+WECC,"severe weather, wind",215.0,160000.0,10,15,0,92.6
+RFC,generator trip,320.0,85000.0,9,13,0,2.8
+MRO,"severe weather, storm, islanding, load shedding",8000.0,1900.0,9,5,0,1.25
+MRO,"severe weather, storm, islanding, load shedding",16.0,6000.0,9,5,0,0.9333333333333333
+RFC,islanding,50.0,9600.0,9,19,0,0.7833333333333333
+SPP,"severe weather, hurricane/tropical storm",215.0,118000.0,9,4,0,27.0
+ERCOT,"severe weather, transmission interruption",1084.0,85000.0,9,7,0,5.3
+WECC,"severe weather, heat, public appeal",215.0,85000.0,9,8,0,7.0
+WECC,"severe weather, heat, public appeal",215.0,85000.0,9,12,0,5.0
+WECC,"severe weather, heat",215.0,85000.0,8,12,0,7.25
+WECC,public appeal,215.0,85000.0,8,16,0,26.0
+WECC,load shedding,180.0,26000.0,8,13,0,1.0666666666666667
+RFC,"severe weather, storm",215.0,75000.0,8,18,0,84.5
+RFC,"severe weather, storm",215.0,629590.0,8,16,0,126.81666666666666
+SERC,"severe weather, thunderstorm",100.0,58500.0,8,23,1,1.6
+SERC,severe weather,200.0,93300.0,8,21,0,25.316666666666666
+SPP,"severe weather, heat",20.0,85000.0,8,14,0,4.0
+SERC,"severe weather, thunderstorm",215.0,63000.0,8,1,0,22.5
+SERC,public appeal,215.0,85000.0,8,12,0,8.666666666666666
+SERC,public appeal,215.0,85000.0,8,12,0,8.25
+RFC,"severe weather, thunderstorm",90.0,55000.0,8,14,0,1.3
+SERC,public appeal,215.0,85000.0,8,13,0,8.0
+RFC,"voltage reduction, public appeal",215.0,85000.0,8,15,0,2.05
+RFC,"severe weather, storm",215.0,60000.0,7,15,0,80.5
+SERC,"severe weather, storm",72.0,107000.0,7,15,0,6.416666666666667
+RFC,severe weather,300.0,135000.0,7,18,0,8.0
+WECC,"wild fire, load shedding",306.0,85000.0,7,16,0,4.716666666666667
+NPCC,"severe weather, storm",650.0,300000.0,7,11,0,43.0
+WECC,"islanding, load shedding, public appeal",60.0,0.0,7,17,0,1.0333333333333334
+RFC,"severe weather, storm",215.0,69000.0,7,19,0,60.0
+WECC,public appeal,215.0,85000.0,7,10,0,55.016666666666666
+WECC,load shedding,399.0,98700.0,6,9,0,0.7666666666666667
+NPCC,load shedding,460.0,85000.0,6,15,0,0.8
+NPCC,"severe weather, thunderstorm",460.0,137000.0,6,15,0,0.8166666666666667
+WECC,load shedding,424.0,80000.0,6,10,0,0.9166666666666666
+WECC,generator trip,140.0,85000.0,5,13,0,3.033333333333333
+NPCC,"severe weather, storm",215.0,67000.0,5,18,0,59.0
+RFC,"severe weather, thunderstorm",500.0,66000.0,5,15,0,40.0
+WECC,generator trip,150.0,85000.0,5,11,0,2.5833333333333335
+WECC,generator trip,150.0,85000.0,5,9,0,3.8333333333333335
+ERCOT,"severe weather, storm",215.0,300000.0,5,13,0,30.5
+SERC,"severe weather, wind",90.0,242000.0,4,14,0,4.983333333333333
+NPCC,"severe weather, thunderstorm",215.0,102568.0,4,8,0,11.0
+SERC,"severe weather, wind",215.0,33000.0,4,11,0,8.0
+RFC,"severe weather, thunderstorm",160.0,138000.0,4,14,0,51.0
+NPCC,"severe weather, winter storm",215.0,127545.0,4,10,0,60.06666666666667
+NPCC,"severe weather, wind",65.0,70000.0,4,9,1,2.0
+WECC,"severe weather, wind",200.0,158977.0,4,0,0,20.5
+WECC,generator trip,130.0,85000.0,4,9,0,2.2333333333333334
+NPCC,"severe weather, winter storm",215.0,117142.0,4,21,0,15.833333333333334
+ERCOT,"severe weather, thunderstorm",179.0,67000.0,3,7,1,11.5
+SERC,"severe weather, storm",95.0,25445.0,3,21,0,25.833333333333332
+WECC,"severe weather, winter storm",110.0,671189.0,2,0,0,68.0
+MRO,"severe weather, winter storm",210.0,75000.0,2,16,1,176.95
+RFC,"severe weather, winter storm",750.0,215000.0,2,19,1,5.4
+MRO,"severe weather, winter storm",400.0,140000.0,2,18,1,5.783333333333333
+RFC,"severe weather, winter storm",400.0,155183.0,2,17,0,84.5
+RFC,"severe weather, winter storm",250.0,367500.0,2,14,0,58.0
+WECC,"severe weather, wind",260.0,110433.0,1,2,0,22.0
+RFC,"severe weather, winter storm",500.0,129607.0,1,7,1,152.5
+MRO,"severe weather, winter storm",215.0,225000.0,1,5,1,151.0
+PR,voltage reduction,0.0,0.0,1,10,0,0.48333333333333334
+PR,"wild fire, equipment failure, voltage reduction",50.0,18386.0,12,16,0,50.56666666666667
+WECC,severe weather,420.0,850068.0,12,0,0,129.2
+WECC,"wild fire, transmission interruption",350.0,84500.0,12,19,1,5.5
+WECC,"severe weather, wind",215.0,249500.0,12,19,0,73.0
+WECC,"severe weather, wind",750.0,175000.0,12,0,0,31.983333333333334
+WECC,"severe weather, wind",280.0,75000.0,12,17,0,47.0
+WECC,"severe weather, wind",258.0,24.0,12,9,0,412.8333333333333
+WECC,"severe weather, wind",215.0,111000.0,12,12,0,71.88333333333334
+WECC,"severe weather, wind",360.0,172060.0,12,5,0,160.5
+WECC,"severe weather, wind",215.0,700000.0,12,4,0,379.48333333333335
+WECC,generator trip,220.0,85000.0,12,19,1,2.65
+RFC,"severe weather, wind",215.0,59106.0,12,18,0,11.666666666666666
+MRO,"severe weather, winter storm",215.0,550000.0,11,21,0,213.0
+WECC,"severe weather, winter storm",180.0,63992.0,11,13,1,149.0
+ERCOT,"severe weather, wind",221.0,83000.0,11,10,0,10.0
+SERC,severe weather,363.0,109000.0,11,15,0,2.0
+WECC,"severe weather, wind",50.0,50000.0,11,13,0,85.58333333333333
+MRO,"severe weather, winter storm",215.0,65000.0,10,5,0,35.666666666666664
+RFC,"severe weather, wind",215.0,90000.0,10,13,0,52.0
+HECO,earthquake,110.0,59886.0,10,7,1,9.05
+HECO,earthquake,1170.0,291000.0,10,7,1,31.766666666666666
+NPCC,"severe weather, winter storm",600.0,250000.0,10,17,0,246.2
+NPCC,"severe weather, winter storm",353.0,120000.0,10,20,0,219.0
+ERCOT,load shedding,339.0,85000.0,10,17,0,4.516666666666667
+WECC,load shedding,308.0,130000.0,10,15,0,5.566666666666666
+RFC,"severe weather, thunderstorm",215.0,471932.0,10,14,0,28.0
+SERC,"severe weather, thunderstorm",84.0,56500.0,9,20,0,2.033333333333333
+PR,"load shedding, voltage reduction",59.0,34716.0,9,8,0,0.2
+RFC,"severe weather, hurricane/tropical storm",400.0,100000.0,9,20,0,69.0
+SERC,"severe weather, hurricane/tropical storm",500.0,333000.0,9,6,0,56.733333333333334
+RFC,"severe weather, hurricane/tropical storm",380.0,105000.0,9,10,0,76.0
+RFC,"severe weather, hurricane/tropical storm",215.0,146094.0,9,15,0,80.0
+SERC,"severe weather, hurricane/tropical storm",215.0,61000.0,9,5,0,4.5
+PR,"load shedding, voltage reduction",180.0,106000.0,8,21,0,1.45
+WECC,"severe weather, thunderstorm",80.0,65000.0,8,20,0,40.0
+RFC,public appeal,75.0,85000.0,8,13,0,5.0
+PR,load shedding,369.0,227480.0,8,14,0,0.5
+MRO,"severe weather, heat",215.0,85000.0,8,12,0,4.75
+NPCC,voltage reduction,215.0,85000.0,8,13,0,3.5833333333333335
+NPCC,"severe weather, thunderstorm",100.0,77000.0,8,19,0,6.0
+RFC,public appeal,90.0,85000.0,8,13,0,7.5
+RFC,"severe weather, heat, public appeal",215.0,85000.0,8,12,0,7.0
+RFC,"severe weather, thunderstorm",215.0,167564.0,7,18,0,50.96666666666667
+WECC,"severe weather, heat",695.0,85000.0,7,14,0,3.0
+WECC,"severe weather, heat",414.0,1.0,7,14,0,3.0
+WECC,"severe weather, heat, public appeal",200.0,1271893.0,7,13,1,122.85
+MRO,"severe weather, storm",1500.0,700000.0,7,18,0,278.0
+SERC,"load shedding, public appeal",40.0,8000.0,7,11,0,6.9
+RFC,"severe weather, thunderstorm",215.0,492955.0,7,18,0,125.38333333333334
+NPCC,"severe weather, thunderstorm",0.0,0.0,7,20,0,2.4166666666666665
+RFC,"severe weather, thunderstorm",215.0,170519.0,7,21,0,12.0
+NPCC,"severe weather, public appeal, voltage reduction",215.0,25000.0,7,18,0,176.26666666666668
+RFC,"severe weather, thunderstorm",150.0,315000.0,7,14,1,106.0
+RFC,"severe weather, thunderstorm",335.0,67000.0,7,17,0,2.8
+RFC,"severe weather, thunderstorm",300.0,75000.0,7,18,1,5.866666666666666
+RFC,"severe weather, thunderstorm",750.0,195000.0,6,14,0,129.0
+SERC,"severe weather, thunderstorm",70.0,72000.0,6,18,1,3.0
+RFC,severe weather,215.0,111555.0,6,18,0,39.0
+HECO,load shedding,120.0,29300.0,6,14,0,3.95
+RFC,"severe weather, thunderstorm",335.0,70000.0,6,18,0,43.5
+RFC,severe weather,800.0,210000.0,5,19,0,37.166666666666664
+WECC,"severe weather, thunderstorm",133.0,85000.0,5,15,0,7.283333333333333
+PR,load shedding,140.0,94639.0,5,14,0,0.55
+WECC,"equipment failure, wild fire",300.0,55655.0,5,15,0,6.083333333333333
+PR,"severe weather, thunderstorm",237.0,164105.0,4,14,1,0.8333333333333334
+ERCOT,severe weather,219.0,82000.0,4,7,0,3.0
+ERCOT,load shedding,1000.0,200000.0,4,15,0,4.083333333333333
+ERCOT,load shedding,380.0,489478.0,4,16,0,3.15
+ERCOT,"load shedding, public appeal",37.0,8000.0,4,16,0,2.1666666666666665
+ERCOT,"load shedding, public appeal",260.0,68000.0,4,16,0,2.0166666666666666
+ERCOT,load shedding,108.0,51404.0,4,16,0,1.5833333333333333
+SERC,"severe weather, tornado",300.0,115589.0,4,4,1,7.0
+PR,"voltage reduction, load shedding",116.0,54700.0,4,8,0,0.7666666666666667
+RFC,"severe weather, tornado, storm",1000.0,186000.0,4,21,1,55.416666666666664
+RFC,severe weather,200.0,65400.0,3,20,1,39.5
+SERC,severe weather,215.0,73000.0,3,14,0,8.0
+WECC,"severe weather, winter storm",215.0,160000.0,2,18,0,44.083333333333336
+WECC,load shedding,428.0,85000.0,2,8,1,7.316666666666666
+NPCC,severe weather,250.0,200000.0,2,4,0,7.466666666666667
+RFC,"severe weather, winter storm",100.0,252089.0,2,12,0,107.0
+RFC,"severe weather, winter storm",50.0,58000.0,2,2,1,29.0
+RFC,"severe weather, winter storm",300.0,60000.0,2,0,1,65.63333333333334
+RFC,"severe weather, winter storm",80.0,130000.0,2,2,1,62.0
+RFC,"severe weather, winter storm",250.0,126000.0,2,5,1,8.083333333333334
+RFC,"severe weather, winter storm",500.0,180000.0,2,21,1,74.0
+WECC,"severe weather, wind",215.0,140000.0,2,4,1,99.5
+WECC,"severe weather, wind",150.0,123827.0,2,1,1,46.45
+NPCC,"severe weather, storm",75.0,63000.0,1,15,0,3.3
+RFC,"severe weather, wind",215.0,142315.0,1,15,1,49.75
+WECC,"severe weather, storm",800.0,1667316.0,12,6,1,123.0
+SERC,"severe weather, winter storm",3500.0,683000.0,12,4,0,157.0
+SERC,"severe weather, winter storm",75.0,52659.0,12,5,0,31.083333333333332
+MAIN,"severe weather, thunderstorm",10.0,48000.0,11,16,1,50.0
+ECAR,"severe weather, thunderstorm",408.0,272355.0,11,23,1,48.983333333333334
+ECAR,"severe weather, thunderstorm",212.0,118000.0,11,7,1,136.0
+WECC,equipment failure,136.0,85000.0,11,18,0,0.21666666666666667
+MAAC,"severe weather, hurricane/tropical storm",400.0,303795.0,10,20,0,212.5
+FRCC,"severe weather, hurricane/tropical storm",280.0,105000.0,10,4,0,12.0
+FRCC,"severe weather, hurricane/tropical storm",148.0,84900.0,10,7,0,401.0
+FRCC,"severe weather, hurricane/tropical storm",10000.0,3241437.0,10,20,1,18.0
+PR,"voltage reduction, load shedding",360.0,85682.0,10,9,1,1.9333333333333333
+PR,"voltage reduction, load shedding",312.0,71240.0,10,17,1,0.23333333333333334
+ECAR,"severe weather, hurricane/tropical storm",700.0,190000.0,9,10,1,104.0
+ERCOT,"severe weather, hurricane/tropical storm",260.0,200000.0,9,6,1,203.0
+ERCOT,"severe weather, hurricane/tropical storm",1950.0,715000.0,9,17,0,27.0
+SPP,"severe weather, hurricane/tropical storm",215.0,766000.0,9,21,0,34.5
+SPP,"severe weather, hurricane/tropical storm",350.0,125000.0,9,13,0,313.4
+FRCC,"severe weather, hurricane/tropical storm, fuel supply emergency, public appeal",0.0,0.0,9,7,0,124.48333333333333
+FRCC,"severe weather, hurricane/tropical storm, fuel supply emergency, public appeal",0.0,0.0,9,12,0,168.0
+ECAR,"severe weather, thunderstorm",366.0,53000.0,9,11,0,108.5
+MRO,"severe weather, tornado",215.0,200000.0,9,19,0,148.0
+SERC,"severe weather, hurricane/tropical storm",215.0,60000.0,9,15,0,24.0
+MAIN,"severe weather, storm",600.0,110000.0,9,18,0,73.5
+PR,"voltage reduction, load shedding",249.0,66480.0,9,14,0,0.25
+WECC,equipment failure,2578.0,900000.0,9,12,0,1.4
+FRCC,"severe weather, hurricane/tropical storm, fuel supply emergency, public appeal",0.0,0.0,8,16,0,280.0
+SPP,"severe weather, hurricane/tropical storm",215.0,1.1,8,6,0,24.0
+FRCC,"severe weather, hurricane/tropical storm, fuel supply emergency",0.0,0.0,8,7,0,223.83333333333334
+SPP,"severe weather, hurricane/tropical storm",300.0,143000.0,8,1,0,11.533333333333333
+FRCC,"severe weather, hurricane/tropical storm, fuel supply emergency, public appeal",0.0,0.0,8,17,0,223.01666666666668
+SERC,"severe weather, hurricane/tropical storm",118.5,323529.0,8,15,0,284.1666666666667
+SERC,"severe weather, hurricane/tropical storm",5120.0,512049.0,8,7,0,14.833333333333334
+WECC,"load shedding, transmission interruption",864.0,409000.0,8,15,0,4.15
+WECC,"load shedding, public appeal",215.0,85000.0,8,15,0,4.166666666666667
+ECAR,"severe weather, thunderstorm",650.0,50797.0,8,14,1,2.1
+PR,"voltage reduction, load shedding",259.0,71864.0,8,19,0,0.6333333333333333
+WECC,equipment failure,240.0,85000.0,8,12,0,3.3666666666666667
+PR,"voltage reduction, load shedding",175.0,47116.0,8,10,0,0.31666666666666665
+SERC,"severe weather, thunderstorm",300.0,52200.0,7,20,0,92.5
+MAAC,"severe weather, thunderstorm",215.0,93837.0,7,16,0,28.566666666666666
+MAAC,"severe weather, thunderstorm",215.0,64943.0,7,17,0,75.28333333333333
+MAAC,"severe weather, thunderstorm",215.0,87600.0,7,18,0,46.0
+MAAC,"severe weather, thunderstorm",215.0,55118.0,7,1,1,81.8
+WECC,load shedding,206.0,133900.0,7,13,0,4.083333333333333
+WECC,load shedding,197.0,128050.0,7,14,0,2.85
+SERC,"severe weather, hurricane/tropical storm",45.0,228102.0,7,8,1,48.0
+SERC,"severe weather, hurricane/tropical storm",51.2,50000.0,7,12,1,28.666666666666668
+SPP,"severe weather, hurricane/tropical storm",215.0,287000.0,7,21,0,12.0
+PR,load shedding,226.0,132290.0,7,1,1,0.31666666666666665
+ECAR,"severe weather, thunderstorm",1000.0,114711.0,6,16,0,127.0
+MAIN,"equipment failure, transmission interruption",350.0,51500.0,6,20,0,2.4833333333333334
+PR,voltage reduction,35.0,600000.0,6,11,0,5.983333333333333
+MRO,"severe weather, thunderstorm",50.0,300000.0,6,4,0,66.0
+NPCC,"severe weather, thunderstorm",215.0,65000.0,6,12,0,54.0
+MAAC,"severe weather, thunderstorm",215.0,143000.0,6,16,0,29.283333333333335
+ECAR,"severe weather, thunderstorm",1826.0,201580.0,6,14,1,113.5
+ECAR,"severe weather, thunderstorm",50.0,105000.0,6,14,1,52.0
+ERCOT,"severe weather, thunderstorm",328.0,123000.0,5,20,1,6.5
+PR,voltage reduction,529.0,85000.0,5,19,0,1.5166666666666666
+ERCOT,"severe weather, thunderstorm",672.0,243000.0,5,15,1,7.0
+SERC,"severe weather, thunderstorm",100.0,51808.0,4,8,1,2.0
+ECAR,"severe weather, winter storm",215.0,150000.0,4,6,1,96.0
+PR,voltage reduction,345.0,116552.0,4,4,1,0.43333333333333335
+WECC,"severe weather, thunderstorm",126.0,85000.0,4,15,0,0.13333333333333333
+SERC,"severe weather, wind",180.0,51600.0,3,11,0,4.0
+PR,voltage reduction,200.0,85000.0,2,0,0,0.11666666666666667
+PR,"equipment failure, voltage reduction",648.0,372288.0,2,8,0,0.4166666666666667
+PR,load shedding,325.0,139438.0,2,13,0,0.2833333333333333
+PR,equipment failure,380.0,85000.0,2,13,0,0.3
+SERC,"severe weather, winter storm",65.0,82000.0,1,16,1,23.0
+SERC,"severe weather, winter storm",100.0,150000.0,1,10,1,48.0
+PR,"load shedding, voltage reduction",225.0,70717.0,1,6,0,0.2
+PR,"load shedding, voltage reduction",385.0,85000.0,1,12,0,0.11666666666666667
+PR,voltage reduction,140.0,85000.0,1,10,1,0.7
+PR,voltage reduction,209.0,85000.0,1,9,0,0.16666666666666666
+WECC,"severe weather, winter storm",120.0,442000.0,1,13,0,67.0
+ECAR,"severe weather, winter storm",250.0,246990.0,1,16,0,194.0
+ECAR,"severe weather, winter storm",545.0,114791.0,1,21,0,253.83333333333334
+SPP,"severe weather, winter storm",200.0,211000.0,1,18,0,234.0
+WECC,severe weather,100.0,95000.0,12,7,0,3.0
+ECAR,"severe weather, winter storm",800.0,359171.0,12,3,0,211.38333333333333
+MAAC,"severe weather, wind",270.0,122000.0,12,10,0,37.983333333333334
+MAAC,"severe weather, storm",215.0,105312.0,12,7,0,38.65
+SERC,"severe weather, thunderstorm",100.0,83450.0,11,10,0,6.0
+ERCOT,"severe weather, thunderstorm",150.0,119000.0,11,22,0,3.0
+NPCC,"severe weather, winter storm",165.0,165000.0,11,4,1,20.6
+NPCC,"fuel supply emergency, natural gas",0.0,0.0,11,14,0,70.86666666666666
+ECAR,"severe weather, wind",60.0,122000.0,10,10,1,56.0
+ECAR,"severe weather, wind",700.0,159870.0,10,12,1,97.33333333333333
+WECC,transmission interruption,103.0,59458.0,10,15,0,2.683333333333333
+SPP,"wild fire, public appeal",215.0,85000.0,10,11,0,23.0
+WECC,"severe weather, wind",140.0,407440.0,10,22,0,34.5
+PR,equipment failure,215.0,85000.0,10,17,1,26.8
+NPCC,equipment failure,215.0,85000.0,9,16,0,0.1
+SERC,"severe weather, hurricane/tropical storm",854.0,85455.0,9,8,0,6.0
+FRCC,"severe weather, hurricane/tropical storm",350.0,110000.0,9,3,1,102.0
+FRCC,"severe weather, hurricane/tropical storm",1800.0,722000.0,9,6,1,114.0
+FRCC,"severe weather, hurricane/tropical storm",1250.0,285300.0,9,2,1,22.0
+FRCC,"severe weather, hurricane/tropical storm",125.0,26000.0,9,17,1,16.0
+SERC,"severe weather, hurricane/tropical storm",400.0,112000.0,9,4,0,31.5
+SERC,"severe weather, hurricane/tropical storm",500.0,175000.0,9,21,0,91.0
+SERC,"severe weather, hurricane/tropical storm",263.0,75000.0,9,2,0,8.033333333333333
+SERC,"severe weather, hurricane/tropical storm",916.0,916316.0,9,19,0,48.0
+SERC,"severe weather, hurricane/tropical storm",2200.0,150000.0,9,10,0,26.0
+SERC,"severe weather, hurricane/tropical storm",3000.0,99000.0,9,13,0,71.0
+FRCC,"severe weather, hurricane/tropical storm",200.0,65000.0,9,1,1,112.0
+FRCC,"severe weather, hurricane/tropical storm",2100.0,832898.0,9,7,1,161.0
+FRCC,"severe weather, hurricane/tropical storm",6000.0,2775093.0,9,8,1,48.0
+FRCC,"severe weather, hurricane/tropical storm",1100.0,268000.0,9,10,1,201.0
+FRCC,"severe weather, hurricane/tropical storm",125.0,26000.0,9,21,0,41.0
+SERC,"severe weather, hurricane/tropical storm",150.0,99816.0,8,18,0,20.616666666666667
+NPCC,"severe weather, thunderstorm, transmission interruption",22700.0,380000.0,8,15,0,6.233333333333333
+SERC,"severe weather, hurricane/tropical storm",500.0,94000.0,8,13,1,10.0
+FRCC,"severe weather, hurricane/tropical storm",250.0,78000.0,8,16,0,3.683333333333333
+FRCC,"severe weather, hurricane/tropical storm",65.0,23000.0,8,22,0,18.316666666666666
+FRCC,"severe weather, hurricane/tropical storm",1300.0,502000.0,8,8,0,232.0
+FRCC,"severe weather, hurricane/tropical storm",1400.0,1200000.0,8,15,0,8.0
+PR,generator trip,451.7,259478.0,8,8,0,2.783333333333333
+WECC,equipment failure,480.0,182000.0,8,12,0,1.0666666666666667
+MAIN,"severe weather, storm",127.0,127000.0,8,21,0,10.0
+SPP,"generator trip, public appeal, load shedding",215.0,85000.0,8,10,0,10.0
+SERC,"severe weather, storm",61.0,61004.0,7,22,1,1.0
+SPP,public appeal,215.0,85000.0,7,15,1,29.25
+MAIN,"severe weather, thunderstorm",200.0,200000.0,7,17,0,25.5
+PR,wild fire,200.0,61624.0,7,15,0,2.1166666666666667
+WECC,"wild fire, load shedding",214.0,85000.0,7,14,0,11.566666666666666
+ECAR,"severe weather, thunderstorm",600.0,135000.0,7,16,0,87.5
+FRCC,generator trip,283.0,42124.0,7,13,0,3.683333333333333
+SERC,"severe weather, thunderstorm",120.0,88110.0,7,13,0,10.4
+SERC,"severe weather, thunderstorm",50.0,50595.0,6,19,0,1.0
+WECC,load shedding,157.0,35000.0,6,17,0,1.5833333333333333
+WECC,equipment failure,200.0,30000.0,6,7,0,6.966666666666667
+MAPP,"severe weather, tornado",428.0,120212.0,6,17,1,0.06666666666666667
+ECAR,"severe weather, thunderstorm",280.0,56874.0,6,2,0,111.41666666666667
+ECAR,"severe weather, thunderstorm",350.0,59057.0,6,1,0,134.23333333333332
+ERCOT,"severe weather, wind",1900.0,500000.0,6,17,0,8.0
+FRCC,public appeal,0.0,0.0,5,12,0,60.0
+FRCC,public appeal,0.0,0.0,5,12,0,60.0
+FRCC,public appeal,0.0,0.0,5,12,0,60.0
+ECAR,"severe weather, thunderstorm",303.0,122600.0,5,11,0,130.0
+ECAR,"severe weather, thunderstorm",630.0,250000.0,5,16,0,76.0
+ECAR,"severe weather, thunderstorm",200.0,248209.0,5,13,0,95.0
+MAAC,"severe weather, wind, rain",60.0,94366.0,5,5,0,90.5
+ECAR,"severe weather, thunderstorm",133.0,281000.0,5,2,0,70.0
+ECAR,"severe weather, thunderstorm",177.0,127000.0,5,2,0,70.0
+ERCOT,"severe weather, thunderstorm",85.0,62500.0,5,15,0,2.5
+WECC,"severe weather, heat",662.0,940.0,5,14,0,4.5
+WECC,"severe weather, wind",300.0,187000.0,4,12,0,71.41666666666667
+FRCC,"severe weather, wind",250.0,179000.0,4,5,0,4.75
+ERCOT,"severe weather, thunderstorm",100.0,85000.0,4,20,1,20.0
+WECC,equipment failure,300.0,100000.0,3,13,0,0.65
+WECC,fuel supply emergency,300.0,70000.0,3,18,0,0.55
+SERC,"severe weather, storm",1000.0,206000.0,3,18,1,37.5
+ERCOT,"severe weather, wind",300.0,63000.0,3,5,0,297.75
+SERC,"severe weather, storm",10.0,47165.0,2,0,0,1.5
+WECC,"severe weather, winter storm",240.0,505000.0,2,0,0,33.983333333333334
+WECC,"severe weather, thunderstorm",220.0,85000.0,2,14,0,9.533333333333333
+MAAC,"severe weather, winter storm",60.0,87456.0,2,20,0,96.0
+MAAC,"severe weather, winter storm",300.0,70000.0,1,13,0,15.85
+SERC,"severe weather, winter storm",150.0,30689.0,1,14,0,30.0
+SERC,"severe weather, winter storm",500.0,150000.0,1,10,0,46.0
+SERC,"severe weather, winter storm",475.0,9905.0,1,16,0,62.5
+NPCC,public appeal,100.0,18600.0,1,15,0,52.0
+WECC,"severe weather, winter storm",170.0,263000.0,1,7,0,32.5
+WECC,"severe weather, winter storm",160.0,241000.0,12,21,1,86.5
+WECC,earthquake,220.0,109750.0,12,11,0,0.016666666666666666
+WECC,equipment failure,150.0,120000.0,12,15,1,31.9
+MAIN,transmission interruption,14.0,2.0,12,7,0,13.0
+FRCC,transmission interruption,27.0,16500.0,12,4,0,1.6
+MAIN,equipment failure,500.0,36000.0,12,22,0,82.25
+MAIN,equipment failure,650.0,6.0,12,22,0,57.93333333333333
+WECC,"severe weather, wind",175.0,200000.0,12,7,0,96.0
+NPCC,Other,630.0,300000.0,12,18,0,1.9166666666666667
+MAAC,"severe weather, wind",400.0,104195.0,11,11,0,20.5
+NPCC,"severe weather, wind",180.0,50280.0,11,7,0,23.0
+MAAC,"severe weather, wind",375.0,110000.0,11,6,0,82.0
+SERC,"severe weather, wind",300.0,67000.0,11,13,0,2.183333333333333
+MAIN,"severe weather, wind",371.1,51000.0,11,17,0,2.0
+ECAR,"severe weather, wind",75.0,245000.0,11,17,0,97.0
+ECAR,"severe weather, wind",75.0,160000.0,11,18,0,95.0
+MAAC,"severe weather, tornado",350.0,1.0,11,15,0,0.6333333333333333
+WECC,wild fire,215.0,108000.0,10,1,1,561.1666666666666
+MAAC,"severe weather, hurricane/tropical storm",215.0,530000.0,9,16,0,241.66666666666666
+MAAC,"severe weather, hurricane/tropical storm",1300.0,425000.0,9,21,0,68.0
+SERC,"severe weather, hurricane/tropical storm",500.0,50000.0,9,15,0,25.466666666666665
+MAAC,"severe weather, hurricane/tropical storm",3085.0,237366.0,9,14,0,130.0
+SERC,"severe weather, hurricane/tropical storm",6512.0,1.8,9,8,0,278.3666666666667
+MAIN,transmission interruption,310.0,4.0,9,5,1,12.683333333333334
+MAAC,"severe weather, thunderstorm",1500.0,153000.0,8,16,0,121.63333333333334
+MAAC,"severe weather, thunderstorm",625.0,93000.0,8,16,0,68.0
+NPCC,unknown,11202.0,3125350.0,8,16,0,28.866666666666667
+ECAR,unknown,7000.0,1203000.0,8,16,0,52.28333333333333
+ECAR,unknown,11000.0,2100000.0,8,16,0,38.85
+MAAC,unknown,4100.0,85000.0,8,16,0,13.833333333333334
+ECAR,unknown,18500.0,85000.0,8,15,0,74.0
+NPCC,unknown,2500.0,85000.0,8,16,0,35.583333333333336
+NPCC,unknown,22934.0,85000.0,8,16,0,79.88333333333334
+NPCC,unknown,215.0,840137.0,8,16,0,7.633333333333334
+ECAR,unknown,1007.0,101000.0,8,16,0,44.9
+WECC,equipment failure,440.0,90000.0,7,18,0,1.6666666666666667
+MAAC,"severe weather, storm",500.0,185000.0,7,17,0,60.3
+ERCOT,"severe weather, hurricane/tropical storm",230.0,108000.0,7,8,0,146.1
+SERC,"severe weather, thunderstorm",120.0,80000.0,7,17,0,1.9166666666666667
+ECAR,"severe weather, thunderstorm",11000.0,134500.0,7,4,0,84.0
+MAIN,"severe weather, thunderstorm",215.0,72000.0,7,9,0,6.0
+MAIN,"severe weather, storm",80.0,130000.0,7,3,1,4.0
+ECAR,"severe weather, storm",200.0,55142.0,7,23,0,45.31666666666667
+ECAR,"severe weather, thunderstorm",75.0,131000.0,7,9,0,55.0
+MAIN,"severe weather, thunderstorm",150.0,52000.0,7,6,0,4.0
+WECC,generator trip,200.0,1.0,7,13,0,2.0833333333333335
+WECC,equipment failure,1000.0,47000.0,7,15,0,0.5833333333333334
+WECC,public appeal,0.0,0.0,6,15,1,25.8
+ERCOT,load shedding,476.0,192000.0,5,2,0,0.6166666666666667
+SERC,"severe weather, thunderstorm",130.0,102842.0,5,20,0,12.0
+SERC,"severe weather, thunderstorm",1500.0,139000.0,5,17,0,43.0
+MAIN,vandalism,0.0,0.0,4,15,0,20.316666666666666
+ERCOT,equipment failure,212.0,68530.0,4,11,0,3.1
+NPCC,"severe weather, storm",200.0,160000.0,4,3,0,34.81666666666667
+ECAR,"severe weather, winter storm",300.0,425000.0,4,19,0,70.0
+SERC,"severe weather, winter storm",1000.0,340000.0,2,11,0,44.46666666666667
+ECAR,"vandalism, cyber",215.0,85000.0,1,14,1,12.0
+MAAC,"severe weather, winter storm",215.0,95630.0,12,10,0,46.5
+MAAC,"severe weather, winter storm",250.0,106000.0,12,17,0,12.0
+WECC,"severe weather, winter storm",56.0,385000.0,12,6,0,47.0
+WECC,"severe weather, winter storm",180.0,1.5,12,11,1,113.0
+SERC,"severe weather, winter storm",63.0,130000.0,12,13,0,44.85
+SPP,"severe weather, winter storm",215.0,43000.0,12,18,0,136.0
+NPCC,"severe weather, winter storm",215.0,224912.0,11,6,1,98.0
+WECC,"severe weather, winter storm",270.0,939000.0,11,22,0,86.0
+WECC,load shedding,120.0,1.0,8,3,1,5.6
+SERC,load shedding,51.0,25000.0,8,8,0,3.8333333333333335
+ECAR,severe weather,190.0,190000.0,3,0,1,60.0
+WECC,load shedding,300.0,255000.0,2,10,0,0.7833333333333333
+SPP,"severe weather, winter storm",500.0,1881134.0,1,6,0,198.0
+SPP,"severe weather, winter storm",210.0,95000.0,1,16,0,257.0
+PJM,voltage reduction,0.0,600000.0,8,15,0,4.016666666666667
+NPCC,equipment failure,215.0,85000.0,6,13,0,8.233333333333333
+ERCOT,"severe weather, flooding",215.0,36073.0,6,19,0,169.0
+ERCOT,load shedding,350.0,24506.0,6,16,0,2.783333333333333
+WECC,"load shedding, public appeal",400.0,85000.0,5,15,0,2.3333333333333335
+WECC,unknown,225.0,70848.0,5,15,0,1.8
+WECC,"load shedding, public appeal",300.0,85000.0,5,16,0,1.25
+WECC,load shedding,300.0,85000.0,3,9,0,5.266666666666667
+WECC,load shedding,215.0,25000.0,3,11,0,2.35
+WECC,"load shedding, public appeal",400.0,85000.0,3,11,0,9.233333333333333
+ERCOT,load shedding,215.0,114000.0,3,15,0,24.0
+NPCC,load shedding,340.0,130000.0,3,9,0,1.7166666666666666
+WECC,load shedding,300.0,85000.0,1,8,1,30.583333333333332
+WECC,load shedding,500.0,85000.0,1,1,0,34.25
+SERC,"severe weather, tornado",215.0,60000.0,12,11,1,54.4
+SERC,severe weather,500.0,130000.0,8,18,0,41.5
+SERC,severe weather,215.0,75000.0,8,21,0,20.5
+MAIN,severe weather,215.0,239567.0,8,16,1,20.0
+SERC,"wild fire, transmission interruption",175.0,30500.0,6,17,0,1.3666666666666667
+WECC,"wild fire, transmission interruption",138.0,40911.0,6,15,0,1.1
+SERC,severe weather,450.0,100000.0,5,10,0,188.0
+SPP,voltage reduction,215.0,2.0,5,10,0,35.983333333333334
+NPCC,load shedding,215.0,85000.0,5,11,0,11.35
+ERCOT,severe weather,215.0,238000.0,5,4,0,8.0
+MAIN,transmission interruption,400.0,100000.0,3,16,1,1.1666666666666667
+SERC,"severe weather, winter storm",300.0,81000.0,1,22,1,110.0
+SERC,"severe weather, winter storm",450.0,133000.0,1,8,1,124.0
