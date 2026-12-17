@@ -1,20 +1,35 @@
 import os
-import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-# Replace BASE_DIR with this:
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CLEAN_FILE = os.path.join(BASE_DIR, "Dataset", "cleaned_outages.csv")
-MODEL_FILE = os.path.join(BASE_DIR, "recovery_model.joblib")
 
 st.set_page_config(page_title="Power Outage Recovery Intelligence", layout="wide")
 
 @st.cache_resource
 def load_assets():
-    model = joblib.load(MODEL_FILE)
     data = pd.read_csv(CLEAN_FILE)
+    X = data.drop(columns=["recovery_hours"])
+    y_log = np.log1p(data["recovery_hours"])
+
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ("cat", OneHotEncoder(handle_unknown="ignore"), ["nerc_region", "outage_cause"]),
+            ("num", StandardScaler(), ["demand_loss_mw", "customers_affected", "month", "hour", "is_weekend"])
+        ]
+    )
+
+    model = Pipeline(steps=[
+        ("preprocessor", preprocessor),
+        ("regressor", RandomForestRegressor(n_estimators=200, random_state=42))
+    ])
+    model.fit(X, y_log)
     return model, data
 
 model, df = load_assets()
